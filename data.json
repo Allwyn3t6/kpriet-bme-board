@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T08:11:33.910157+05:30",
+ "updated": "2026-11-29T06:46:54.706621+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -75,14 +75,6 @@
   "city": [
    {
     "kind": "city",
-    "title": "Wildlife, forests, and culture in Gudalur: Sculptures, stories, and interactive workshops",
-    "url": "https://www.thehindu.com/sci-tech/energy-and-environment/wildlife-forests-and-culture-in-gudalur-sculptures-stories-and-interactive-workshops/article71719217.ece",
-    "published": "2026-11-25",
-    "source": "The Hindu",
-    "score": 3
-   },
-   {
-    "kind": "city",
     "title": "5th Nilgiris book festival inaugurated",
     "url": "https://www.thehindu.com/news/cities/Coimbatore/5th-nilgiris-book-festival-inaugurated/article71750144.ece",
     "published": "2026-11-27",
@@ -91,11 +83,11 @@
    },
    {
     "kind": "city",
-    "title": "Coimbatore corporation announces video competition on rainwater harvesting",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/coimbatore-corporation-announces-video-competition-on-rainwater-harvesting/articleshow/136136156.cms",
-    "published": null,
-    "source": "Times of India",
-    "score": 2
+    "title": "Collector launches college field visit programme for government school students in Salem",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/collector-launches-college-field-visit-programme-for-government-school-students-in-salem/article71753998.ece",
+    "published": "2026-11-28",
+    "source": "The Hindu",
+    "score": 3
    },
    {
     "kind": "city",
@@ -107,48 +99,56 @@
    },
    {
     "kind": "city",
-    "title": "Election Literacy Club district-level competitions held in Coimbatore, Tirupur",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/election-literacy-club-district-level-competitions-held-in-coimbatore-tirupur/articleshow/136166753.cms",
+    "title": "Industry delegation meets Coimbatore airport director",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/industry-delegation-meets-coimbatore-airport-director/article71754878.ece",
+    "published": "2026-11-28",
+    "source": "The Hindu",
+    "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "Stall move by BU to transfer 196 acre to Industries, Forest departments, college association urges Governor, CM",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/stall-move-by-bu-to-transfer-196-acre-to-industries-forest-departments-college-association-urges-governor-cm/article71754683.ece",
+    "published": "2026-11-28",
+    "source": "The Hindu",
+    "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "Agricultural students gain practical insights into conservation of indigenous livestock",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/agricultural-students-gain-practical-insights-into-conservation-of-indigenous-livestock/article71754479.ece",
+    "published": "2026-11-28",
+    "source": "The Hindu",
+    "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "Southern Railway announces changes in train services",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/southern-railway-announces-changes-in-train-services/articleshow/136248542.cms",
     "published": null,
     "source": "Times of India",
     "score": 1
    },
    {
     "kind": "city",
-    "title": "Mobile wildlife forensic lab to be stationed at Pethikuttai in Coimbatore district",
-    "url": "https://www.thehindu.com/news/national/tamil-nadu/mobile-wildlife-forensic-lab-to-be-stationed-at-pethikuttai-in-coimbatore-district/article71743286.ece",
-    "published": "2026-11-25",
+    "title": "Infectious diseases from free-ranging domestic animals threaten Nilgiris wildlife",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/infectious-diseases-from-free-ranging-domestic-animals-threaten-nilgiris-wildlife/article71745974.ece",
+    "published": "2026-11-26",
     "source": "The Hindu",
     "score": 1
    },
    {
     "kind": "city",
-    "title": "Primary Agricultural Cooperative Credit Societies to function in Coimbatore on Nov. 28 and 29. to help with loan waiver",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/primary-agricultural-cooperative-credit-societies-to-function-in-coimbatore-on-nov-28-and-29-to-help-with-loan-waiver/article71742738.ece",
-    "published": "2026-11-25",
-    "source": "The Hindu",
-    "score": 1
-   },
-   {
-    "kind": "city",
-    "title": "CPI(M) urges Tiruppur administration to conduct special medical camps to control dengue",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/cpim-urges-tiruppur-administration-to-conduct-special-medical-camps-to-control-dengue/article71742878.ece",
-    "published": "2026-11-25",
-    "source": "The Hindu",
-    "score": 1
-   },
-   {
-    "kind": "city",
-    "title": "Paralympic sports complex construction at a snail’s pace in Coimbatore",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/paralympic-sports-complex-construction-at-a-snails-pace-in-coimbatore/article71742393.ece",
-    "published": "2026-11-25",
+    "title": "Salem, Dharmapuri districts log moderate rainfall",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/salem-dharmapuri-districts-log-moderate-rainfall/article71746090.ece",
+    "published": "2026-11-26",
     "source": "The Hindu",
     "score": 1
    }
   ]
  },
  "quote": {
-  "text": "Arise, awake, and stop not till the goal is reached.",
+  "text": "Take up one idea. Make that one idea your life.",
   "author": "Swami Vivekananda"
  }
 }
