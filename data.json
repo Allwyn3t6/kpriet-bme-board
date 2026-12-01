@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:47:51.874710+05:30",
+ "updated": "2026-12-01T21:37:42.735938+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -47,18 +47,24 @@
    },
    {
     "kind": "kpriet_story",
-    "title": "Awareness Programme on Essay Writing and Quiz Competition on 14.11.2026",
-    "url": "https://www.kpriet.ac.in/stories/5282/awareness-programme-on-essay-writing-and-quiz-competition-on-14112026",
-    "published": "2026-11-14"
+    "title": "HackerRank Code Sprint: Freshers Edition- 2026",
+    "url": "https://www.kpriet.ac.in/stories/5325/hackerrank-code-sprint-freshers-edition-2026",
+    "published": "2026-11-24"
    },
    {
     "kind": "kpriet_story",
-    "title": "Cyber security Awareness: Industry Trends & Career Insights",
-    "url": "https://www.kpriet.ac.in/stories/5277/cyber-security-awareness-industry-trends-career-insights",
-    "published": "2026-11-13"
+    "title": "National Level Adventure Camp – 2026 at the Regional Adventure Sports Centre, Mcleodganj, Dharamshala, Kangra District, Himachal Pradesh from 18.11.2026 to 27.11.2026.",
+    "url": "https://www.kpriet.ac.in/stories/5322/national-level-adventure-camp-2026-at-the-regional-adventure-sports-centre-mcleodganj-dharamshala-kangra-district-himachal-pradesh-from-18112026-to-27112026",
+    "published": null
    }
   ],
   "events": [
+   {
+    "kind": "kpriet_event",
+    "title": "Research Immersion Day - Phase I",
+    "url": "https://www.kpriet.ac.in/happenings/5356/research-immersion-day-phase-i",
+    "published": "2026-12-01"
+   },
    {
     "kind": "kpriet_event",
     "title": "From Classroom to Industry: Skills for Future Chemical Engineers",
@@ -75,14 +81,6 @@
   "city": [
    {
     "kind": "city",
-    "title": "5th Nilgiris book festival inaugurated",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/5th-nilgiris-book-festival-inaugurated/article71750144.ece",
-    "published": "2026-11-27",
-    "source": "The Hindu",
-    "score": 3
-   },
-   {
-    "kind": "city",
     "title": "Collector launches college field visit programme for government school students in Salem",
     "url": "https://www.thehindu.com/news/cities/Coimbatore/collector-launches-college-field-visit-programme-for-government-school-students-in-salem/article71753998.ece",
     "published": "2026-11-28",
@@ -91,64 +89,72 @@
    },
    {
     "kind": "city",
-    "title": "TNAU team bags top honours at StartupTN’s GREENOVATE 2026",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/tnau-team-bags-top-honours-at-startuptns-greenovate-2026/article71750660.ece",
-    "published": "2026-11-27",
-    "source": "The Hindu",
-    "score": 2
-   },
-   {
-    "kind": "city",
-    "title": "Industry delegation meets Coimbatore airport director",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/industry-delegation-meets-coimbatore-airport-director/article71754878.ece",
-    "published": "2026-11-28",
-    "source": "The Hindu",
-    "score": 2
-   },
-   {
-    "kind": "city",
-    "title": "Stall move by BU to transfer 196 acre to Industries, Forest departments, college association urges Governor, CM",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/stall-move-by-bu-to-transfer-196-acre-to-industries-forest-departments-college-association-urges-governor-cm/article71754683.ece",
-    "published": "2026-11-28",
-    "source": "The Hindu",
-    "score": 2
-   },
-   {
-    "kind": "city",
-    "title": "Agricultural students gain practical insights into conservation of indigenous livestock",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/agricultural-students-gain-practical-insights-into-conservation-of-indigenous-livestock/article71754479.ece",
-    "published": "2026-11-28",
-    "source": "The Hindu",
-    "score": 2
-   },
-   {
-    "kind": "city",
-    "title": "Southern Railway announces changes in train services",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/southern-railway-announces-changes-in-train-services/articleshow/136248542.cms",
+    "title": "Avoid consuming mushrooms that sprout naturally during monsoon season, warns horticulture dept",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/avoid-consuming-mushrooms-that-sprout-naturally-during-monsoon-season-warns-horticulture-dept/articleshow/136300868.cms",
     "published": null,
     "source": "Times of India",
     "score": 1
    },
    {
     "kind": "city",
-    "title": "Expert Committee formed by Water Resources Department to analyse Parambikulam Aliyar Project water usage pattern in command area",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/expert-committee-formed-by-water-resources-department-to-analyse-parambikulam-aliyar-project-water-usage-pattern-in-command-area/article71751514.ece",
-    "published": "2026-11-27",
+    "title": "Water Resources Department explores scope to divert water from Amaravathy river to arid villages in Kangayam Block",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/water-resources-department-explores-scope-to-divert-water-from-amaravathy-river-to-arid-villages-in-kangayam-block/article71761601.ece",
+    "published": "2026-11-30",
     "source": "The Hindu",
     "score": 1
    },
    {
     "kind": "city",
-    "title": "Imtex 2027 to see strong participation from Tamil Nadu",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/imtex-2027-to-see-strong-participation-from-tamil-nadu/article71751571.ece",
-    "published": "2026-11-27",
+    "title": "Road users seek comprehensive parking policy to address Coimbatore’s parking woes",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/road-users-seek-comprehensive-parking-policy-to-address-coimbatores-parking-woes/article71761090.ece",
+    "published": "2026-11-30",
     "source": "The Hindu",
     "score": 1
+   },
+   {
+    "kind": "city",
+    "title": "CITU appeals for leave during Hethai Amman festival for Tasmac employees in The Nilgiris",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/citu-appeals-for-leave-during-hethai-amman-festival-for-tasmac-employees-in-the-nilgiris/article71760601.ece",
+    "published": "2026-11-30",
+    "source": "The Hindu",
+    "score": 1
+   },
+   {
+    "kind": "city",
+    "title": "NABARD-backed development programme launched in Palamalai Hills",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/nabard-backed-development-programme-launched-in-palamalai-hills/article71764872.ece",
+    "published": "2026-12-01",
+    "source": "The Hindu",
+    "score": 1
+   },
+   {
+    "kind": "city",
+    "title": "Private job fair to be held in Salem on December 12",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/private-job-fair-to-be-held-in-salem-on-december-12/article71757702.ece",
+    "published": "2026-11-29",
+    "source": "The Hindu",
+    "score": 1
+   },
+   {
+    "kind": "city",
+    "title": "Mettupalayam-Coonoor ghat road to reopen on trial basis on Dec 3",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/mettupalayam-coonoor-ghat-road-to-reopen-on-trial-basis-on-dec-3/articleshow/136338298.cms",
+    "published": null,
+    "source": "Times of India",
+    "score": 0
+   },
+   {
+    "kind": "city",
+    "title": "Temperature drops to 1 degree Celsius at Thalaikundha in the Nilgiris; heavy frost draws tourists",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/temperature-drops-to-1-degree-celsius-at-thalaikundha-in-the-nilgiris-heavy-frost-draws-tourists/articleshow/136331648.cms",
+    "published": null,
+    "source": "Times of India",
+    "score": 0
    }
   ]
  },
  "quote": {
-  "text": "Education is the manifestation of the perfection already in man.",
-  "author": "Swami Vivekananda"
+  "text": "The important thing is not to stop questioning.",
+  "author": "Albert Einstein"
  }
 }
