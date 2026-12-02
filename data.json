@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:37:42.735938+05:30",
+ "updated": "2026-12-02T19:23:52.055814+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -61,9 +61,9 @@
   "events": [
    {
     "kind": "kpriet_event",
-    "title": "Research Immersion Day - Phase I",
-    "url": "https://www.kpriet.ac.in/happenings/5356/research-immersion-day-phase-i",
-    "published": "2026-12-01"
+    "title": "Expert Lecture on NP Completeness and Approximation Algorithms",
+    "url": "https://www.kpriet.ac.in/happenings/5358/expert-lecture-on-np-completeness-and-approximation-algorithms",
+    "published": "2026-12-02"
    },
    {
     "kind": "kpriet_event",
@@ -81,11 +81,11 @@
   "city": [
    {
     "kind": "city",
-    "title": "Collector launches college field visit programme for government school students in Salem",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/collector-launches-college-field-visit-programme-for-government-school-students-in-salem/article71753998.ece",
-    "published": "2026-11-28",
+    "title": "Cultural traditions of indigenous communities provide livelihoods as well as identity: Ranjana Chopra, Secretary, Ministry of Tribal Affairs",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/cultural-traditions-of-indigenous-communities-provide-livelihoods-as-well-as-identity-ranjana-chopra-secretary-ministry-of-tribal-affairs/article71768557.ece",
+    "published": "2026-12-02",
     "source": "The Hindu",
-    "score": 3
+    "score": 2
    },
    {
     "kind": "city",
@@ -129,32 +129,32 @@
    },
    {
     "kind": "city",
-    "title": "Private job fair to be held in Salem on December 12",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/private-job-fair-to-be-held-in-salem-on-december-12/article71757702.ece",
-    "published": "2026-11-29",
+    "title": "Passenger train numbers in Salem Railway Division to be revised from January 1",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/passenger-train-numbers-in-salem-railway-division-to-be-revised-from-january-1/article71768544.ece",
+    "published": "2026-12-02",
     "source": "The Hindu",
     "score": 1
    },
    {
     "kind": "city",
-    "title": "Mettupalayam-Coonoor ghat road to reopen on trial basis on Dec 3",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/mettupalayam-coonoor-ghat-road-to-reopen-on-trial-basis-on-dec-3/articleshow/136338298.cms",
-    "published": null,
-    "source": "Times of India",
-    "score": 0
+    "title": "G.D. Naidu biopic screened as part of Covai Vizha 2027",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/gd-naidu-biopic-screened-as-part-of-covai-vizha-2027/article71768890.ece",
+    "published": "2026-12-02",
+    "source": "The Hindu",
+    "score": 1
    },
    {
     "kind": "city",
-    "title": "Temperature drops to 1 degree Celsius at Thalaikundha in the Nilgiris; heavy frost draws tourists",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/temperature-drops-to-1-degree-celsius-at-thalaikundha-in-the-nilgiris-heavy-frost-draws-tourists/articleshow/136331648.cms",
-    "published": null,
-    "source": "Times of India",
-    "score": 0
+    "title": "Nandri awards to be presented on December 12",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/nandri-awards-to-be-presented-on-december-12/article71765778.ece",
+    "published": "2026-12-02",
+    "source": "The Hindu",
+    "score": 1
    }
   ]
  },
  "quote": {
-  "text": "The important thing is not to stop questioning.",
-  "author": "Albert Einstein"
+  "text": "Nothing in life is to be feared, it is only to be understood.",
+  "author": "Marie Curie"
  }
 }
