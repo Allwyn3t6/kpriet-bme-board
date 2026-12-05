@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:40:29.018009+05:30",
+ "updated": "2026-12-05T06:29:07.171820+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -75,6 +75,14 @@
   "city": [
    {
     "kind": "city",
+    "title": "Induction training launched for 1,947 newly recruited forest field staffers in Coimbatore",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/induction-training-launched-for-1947-newly-recruited-forest-field-staffers-in-coimbatore/articleshow/136458928.cms",
+    "published": null,
+    "source": "Times of India",
+    "score": 2
+   },
+   {
+    "kind": "city",
     "title": "Cultural traditions of indigenous communities provide livelihoods as well as identity: Ranjana Chopra, Secretary, Ministry of Tribal Affairs",
     "url": "https://www.thehindu.com/news/cities/Coimbatore/cultural-traditions-of-indigenous-communities-provide-livelihoods-as-well-as-identity-ranjana-chopra-secretary-ministry-of-tribal-affairs/article71768557.ece",
     "published": "2026-12-03",
@@ -83,34 +91,26 @@
    },
    {
     "kind": "city",
-    "title": "Avoid consuming mushrooms that sprout naturally during monsoon season, warns horticulture dept",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/avoid-consuming-mushrooms-that-sprout-naturally-during-monsoon-season-warns-horticulture-dept/articleshow/136300868.cms",
+    "title": "Textile industry reiterates demand for removal of customs duty on cotton",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/textile-industry-reiterates-demand-for-removal-of-customs-duty-on-cotton/article71777038.ece",
+    "published": "2026-12-04",
+    "source": "The Hindu",
+    "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "Train services affected as commuters hold rail blockade at Chengalpet railway station",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/train-services-affected-as-commuters-hold-rail-blockade-at-chengalpet-railway-station/articleshow/136457875.cms",
     "published": null,
     "source": "Times of India",
     "score": 1
    },
    {
     "kind": "city",
-    "title": "Water Resources Department explores scope to divert water from Amaravathy river to arid villages in Kangayam Block",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/water-resources-department-explores-scope-to-divert-water-from-amaravathy-river-to-arid-villages-in-kangayam-block/article71761601.ece",
-    "published": "2026-11-30",
-    "source": "The Hindu",
-    "score": 1
-   },
-   {
-    "kind": "city",
-    "title": "Road users seek comprehensive parking policy to address Coimbatore’s parking woes",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/road-users-seek-comprehensive-parking-policy-to-address-coimbatores-parking-woes/article71761090.ece",
-    "published": "2026-11-30",
-    "source": "The Hindu",
-    "score": 1
-   },
-   {
-    "kind": "city",
-    "title": "CITU appeals for leave during Hethai Amman festival for Tasmac employees in The Nilgiris",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/citu-appeals-for-leave-during-hethai-amman-festival-for-tasmac-employees-in-the-nilgiris/article71760601.ece",
-    "published": "2026-11-30",
-    "source": "The Hindu",
+    "title": "Coimbatore college women, faculty members stand together to make ‘33% — Thank you Modi ji’ human formation",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/coimbatore-college-women-faculty-members-stand-to-together-to-make-33-thank-you-modi-ji-human-formation/articleshow/136455967.cms",
+    "published": null,
+    "source": "Times of India",
     "score": 1
    },
    {
@@ -148,7 +148,7 @@
   ]
  },
  "quote": {
-  "text": "Wherever the art of medicine is loved, there is also a love of humanity.",
-  "author": "Attributed to Hippocrates"
+  "text": "Quality is never an accident; it is always the result of intelligent effort.",
+  "author": "John Ruskin"
  }
 }
