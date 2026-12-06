@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:29:07.171820+05:30",
+ "updated": "2026-12-06T05:36:34.948266+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -75,6 +75,14 @@
   "city": [
    {
     "kind": "city",
+    "title": "Health Minister inaugurates medical camp at Kodagarai in Krishnagiri",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/health-minister-inaugurates-medical-camp-at-kodagarai-in-krishnagiri/article71781197.ece",
+    "published": "2026-12-05",
+    "source": "The Hindu",
+    "score": 3
+   },
+   {
+    "kind": "city",
     "title": "Induction training launched for 1,947 newly recruited forest field staffers in Coimbatore",
     "url": "https://timesofindia.indiatimes.com/city/coimbatore/induction-training-launched-for-1947-newly-recruited-forest-field-staffers-in-coimbatore/articleshow/136458928.cms",
     "published": null,
@@ -93,9 +101,41 @@
     "kind": "city",
     "title": "Textile industry reiterates demand for removal of customs duty on cotton",
     "url": "https://www.thehindu.com/news/cities/Coimbatore/textile-industry-reiterates-demand-for-removal-of-customs-duty-on-cotton/article71777038.ece",
-    "published": "2026-12-04",
+    "published": "2026-12-05",
     "source": "The Hindu",
     "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "Nature trail at Iduvai Agroforestry Farm initiates toppers in competitions into immersive learning",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/nature-trail-at-iduvai-agroforestry-farm-initiates-toppers-in-competitions-into-immersive-learning/article71781075.ece",
+    "published": "2026-12-05",
+    "source": "The Hindu",
+    "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "Sri Krishna Knowledge Foundation inaugurated as deemed university",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/sri-krishna-knowledge-foundation-inaugurated-as-deemed-university/article71780611.ece",
+    "published": "2026-12-05",
+    "source": "The Hindu",
+    "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "Residents of Thittamedu oppose taking body into village due to temple festival in Namakkal",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/residents-of-thittamedu-oppose-taking-body-into-village-due-to-temple-festival-in-namakkal/article71780368.ece",
+    "published": "2026-12-05",
+    "source": "The Hindu",
+    "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "VC appointment issues will be resolved soon; govt awaits governor’s nod for convocation for 4 lakh-plus students, TN higher education minister says",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/vc-appointment-issues-will-be-resolved-soon-govt-awaits-governors-nod-for-convocation-for-4-lakh-plus-students-tn-higher-education-minister-says/articleshow/136482767.cms",
+    "published": null,
+    "source": "Times of India",
+    "score": 1
    },
    {
     "kind": "city",
@@ -104,51 +144,11 @@
     "published": null,
     "source": "Times of India",
     "score": 1
-   },
-   {
-    "kind": "city",
-    "title": "Coimbatore college women, faculty members stand together to make ‘33% — Thank you Modi ji’ human formation",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/coimbatore-college-women-faculty-members-stand-to-together-to-make-33-thank-you-modi-ji-human-formation/articleshow/136455967.cms",
-    "published": null,
-    "source": "Times of India",
-    "score": 1
-   },
-   {
-    "kind": "city",
-    "title": "NABARD-backed development programme launched in Palamalai Hills",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/nabard-backed-development-programme-launched-in-palamalai-hills/article71764872.ece",
-    "published": "2026-12-01",
-    "source": "The Hindu",
-    "score": 1
-   },
-   {
-    "kind": "city",
-    "title": "G.D. Naidu biopic screened as part of Covai Vizha 2027",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/gd-naidu-biopic-screened-as-part-of-covai-vizha-2027/article71768890.ece",
-    "published": "2026-12-02",
-    "source": "The Hindu",
-    "score": 1
-   },
-   {
-    "kind": "city",
-    "title": "Passenger train numbers in Salem Railway Division to be revised from January 1",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/passenger-train-numbers-in-salem-railway-division-to-be-revised-from-january-1/article71768544.ece",
-    "published": "2026-12-02",
-    "source": "The Hindu",
-    "score": 1
-   },
-   {
-    "kind": "city",
-    "title": "Nandri awards to be presented on December 12",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/nandri-awards-to-be-presented-on-december-12/article71765778.ece",
-    "published": "2026-12-02",
-    "source": "The Hindu",
-    "score": 1
    }
   ]
  },
  "quote": {
-  "text": "Quality is never an accident; it is always the result of intelligent effort.",
-  "author": "John Ruskin"
+  "text": "Research is to see what everybody else has seen, and to think what nobody else has thought.",
+  "author": "Albert Szent-Györgyi"
  }
 }
