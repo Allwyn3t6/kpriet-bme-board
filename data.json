@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:44:55.620881+05:30",
+ "updated": "2026-12-08T13:13:33.840104+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -41,9 +41,9 @@
   "stories": [
    {
     "kind": "kpriet_story",
-    "title": "SCIENCE SPARK – SCHOOL SCIENCE ENRICHMENT PROGRAMME",
-    "url": "https://www.kpriet.ac.in/stories/5327/science-spark-school-science-enrichment-programme",
-    "published": "2026-11-24"
+    "title": "Inaugural Ceremony Industry sponsored Centre of Excellence for Product Development Centre: Vertex",
+    "url": "https://www.kpriet.ac.in/stories/5301/inaugural-ceremony-industry-sponsored-centre-of-excellence-for-product-development-centre-vertex",
+    "published": "2026-11-25"
    },
    {
     "kind": "kpriet_story",
@@ -53,23 +53,29 @@
    },
    {
     "kind": "kpriet_story",
-    "title": "National Level Adventure Camp – 2026 at the Regional Adventure Sports Centre, Mcleodganj, Dharamshala, Kangra District, Himachal Pradesh from 18.11.2026 to 27.11.2026.",
-    "url": "https://www.kpriet.ac.in/stories/5322/national-level-adventure-camp-2026-at-the-regional-adventure-sports-centre-mcleodganj-dharamshala-kangra-district-himachal-pradesh-from-18112026-to-27112026",
-    "published": null
+    "title": "SCIENCE SPARK – SCHOOL SCIENCE ENRICHMENT PROGRAMME",
+    "url": "https://www.kpriet.ac.in/stories/5327/science-spark-school-science-enrichment-programme",
+    "published": "2026-11-24"
    }
   ],
   "events": [
    {
     "kind": "kpriet_event",
-    "title": "From Classroom to Industry: Skills for Future Chemical Engineers",
-    "url": "https://www.kpriet.ac.in/happenings/4634/from-classroom-to-industry-skills-for-future-chemical-engineers",
-    "published": "2027-02-27"
+    "title": "Usability Evaluation and Agile UX Integration",
+    "url": "https://www.kpriet.ac.in/happenings/5368/usability-evaluation-and-agile-ux-integration",
+    "published": "2026-12-08"
    },
    {
     "kind": "kpriet_event",
-    "title": "Green Hydrogen Technologies for a Carbon-Neutral Future",
-    "url": "https://www.kpriet.ac.in/happenings/4635/green-hydrogen-technologies-for-a-carbon-neutral-future",
-    "published": "2027-03-27"
+    "title": "One-Week Winter Student Internship Programme",
+    "url": "https://www.kpriet.ac.in/happenings/5363/one-week-winter-student-internship-programme",
+    "published": "2026-12-14"
+   },
+   {
+    "kind": "kpriet_event",
+    "title": "SMART ENERGY 360° Power Conversion and Intelligent Home Energy Management",
+    "url": "https://www.kpriet.ac.in/happenings/5364/smart-energy-360-power-conversion-and-intelligent-home-energy-management",
+    "published": "2026-12-18"
    }
   ],
   "city": [
@@ -78,6 +84,14 @@
     "title": "Health Minister inaugurates medical camp at Kodagarai in Krishnagiri",
     "url": "https://www.thehindu.com/news/cities/Coimbatore/health-minister-inaugurates-medical-camp-at-kodagarai-in-krishnagiri/article71781197.ece",
     "published": "2026-12-05",
+    "source": "The Hindu",
+    "score": 3
+   },
+   {
+    "kind": "city",
+    "title": "Established arts and science colleges make a case for policy-intervention to transition into Brownfield universities",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/established-arts-and-science-colleges-make-a-case-for-policy-intervention-to-transition-into-brownfield-universities/article71787559.ece",
+    "published": "2026-12-07",
     "source": "The Hindu",
     "score": 3
    },
@@ -123,24 +137,16 @@
    },
    {
     "kind": "city",
-    "title": "VC appointment issues will be resolved soon; govt awaits governor’s nod for convocation for 4 lakh-plus students, TN higher education minister says",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/vc-appointment-issues-will-be-resolved-soon-govt-awaits-governors-nod-for-convocation-for-4-lakh-plus-students-tn-higher-education-minister-says/articleshow/136482767.cms",
-    "published": null,
-    "source": "Times of India",
-    "score": 1
+    "title": "Symposium on Nuclear Physics gets off to a start at Bharathiar University",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/symposium-on-nuclear-physics-gets-off-to-a-start-at-bharathiar-university/article71788018.ece",
+    "published": "2026-12-07",
+    "source": "The Hindu",
+    "score": 2
    },
    {
     "kind": "city",
-    "title": "Train services affected as commuters hold rail blockade at Chengalpet railway station",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/train-services-affected-as-commuters-hold-rail-blockade-at-chengalpet-railway-station/articleshow/136457875.cms",
-    "published": null,
-    "source": "Times of India",
-    "score": 1
-   },
-   {
-    "kind": "city",
-    "title": "Coimbatore college women, faculty members stand together to make ‘33% — Thank you Modi ji’ human formation",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/coimbatore-college-women-faculty-members-stand-to-together-to-make-33-thank-you-modi-ji-human-formation/articleshow/136455967.cms",
+    "title": "Manufacturing units moving to other states does not pose any major setback to TN’s textile ecosystem: Former SIMA chairman",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/manufacturing-units-moving-to-other-states-does-not-pose-any-major-setback-to-tns-textile-ecosystem-former-sima-chairman/articleshow/136536088.cms",
     "published": null,
     "source": "Times of India",
     "score": 1
@@ -148,7 +154,7 @@
   ]
  },
  "quote": {
-  "text": "Alone we can do so little; together we can do so much.",
-  "author": "Helen Keller"
+  "text": "Science is a way of thinking much more than it is a body of knowledge.",
+  "author": "Carl Sagan"
  }
 }
