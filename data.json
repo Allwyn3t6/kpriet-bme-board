@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:13:33.840104+05:30",
+ "updated": "2026-12-09T11:17:54.045220+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -61,12 +61,6 @@
   "events": [
    {
     "kind": "kpriet_event",
-    "title": "Usability Evaluation and Agile UX Integration",
-    "url": "https://www.kpriet.ac.in/happenings/5368/usability-evaluation-and-agile-ux-integration",
-    "published": "2026-12-08"
-   },
-   {
-    "kind": "kpriet_event",
     "title": "One-Week Winter Student Internship Programme",
     "url": "https://www.kpriet.ac.in/happenings/5363/one-week-winter-student-internship-programme",
     "published": "2026-12-14"
@@ -76,6 +70,12 @@
     "title": "SMART ENERGY 360° Power Conversion and Intelligent Home Energy Management",
     "url": "https://www.kpriet.ac.in/happenings/5364/smart-energy-360-power-conversion-and-intelligent-home-energy-management",
     "published": "2026-12-18"
+   },
+   {
+    "kind": "kpriet_event",
+    "title": "From Classroom to Industry: Skills for Future Chemical Engineers",
+    "url": "https://www.kpriet.ac.in/happenings/4634/from-classroom-to-industry-skills-for-future-chemical-engineers",
+    "published": "2027-02-27"
    }
   ],
   "city": [
@@ -94,14 +94,6 @@
     "published": "2026-12-07",
     "source": "The Hindu",
     "score": 3
-   },
-   {
-    "kind": "city",
-    "title": "Induction training launched for 1,947 newly recruited forest field staffers in Coimbatore",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/induction-training-launched-for-1947-newly-recruited-forest-field-staffers-in-coimbatore/articleshow/136458928.cms",
-    "published": null,
-    "source": "Times of India",
-    "score": 2
    },
    {
     "kind": "city",
@@ -129,17 +121,25 @@
    },
    {
     "kind": "city",
-    "title": "Residents of Thittamedu oppose taking body into village due to temple festival in Namakkal",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/residents-of-thittamedu-oppose-taking-body-into-village-due-to-temple-festival-in-namakkal/article71780368.ece",
-    "published": "2026-12-05",
+    "title": "Symposium on Nuclear Physics gets off to a start at Bharathiar University",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/symposium-on-nuclear-physics-gets-off-to-a-start-at-bharathiar-university/article71788018.ece",
+    "published": "2026-12-07",
     "source": "The Hindu",
     "score": 2
    },
    {
     "kind": "city",
-    "title": "Symposium on Nuclear Physics gets off to a start at Bharathiar University",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/symposium-on-nuclear-physics-gets-off-to-a-start-at-bharathiar-university/article71788018.ece",
-    "published": "2026-12-07",
+    "title": "Salem Book Fair clocks ₹2.50 crore in sales as 11-day event concludes",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/salem-book-fair-clocks-250-crore-in-sales-as-11-day-event-concludes/article71790429.ece",
+    "published": "2026-12-08",
+    "source": "The Hindu",
+    "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "Experiential tourism: An immersive journey into Pollachi’s culture, crafts and hospitality",
+    "url": "https://www.thehindu.com/life-and-style/experiential-tourism-an-immersive-journey-into-pollachis-culture-crafts-and-hospitality/article71776506.ece",
+    "published": "2026-12-08",
     "source": "The Hindu",
     "score": 2
    },
@@ -154,7 +154,7 @@
   ]
  },
  "quote": {
-  "text": "Science is a way of thinking much more than it is a body of knowledge.",
-  "author": "Carl Sagan"
+  "text": "Start where you are. Use what you have. Do what you can.",
+  "author": "Arthur Ashe"
  }
 }
