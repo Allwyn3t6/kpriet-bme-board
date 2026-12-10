@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:17:54.045220+05:30",
+ "updated": "2026-12-10T15:09:41.788939+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -81,14 +81,6 @@
   "city": [
    {
     "kind": "city",
-    "title": "Health Minister inaugurates medical camp at Kodagarai in Krishnagiri",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/health-minister-inaugurates-medical-camp-at-kodagarai-in-krishnagiri/article71781197.ece",
-    "published": "2026-12-05",
-    "source": "The Hindu",
-    "score": 3
-   },
-   {
-    "kind": "city",
     "title": "Established arts and science colleges make a case for policy-intervention to transition into Brownfield universities",
     "url": "https://www.thehindu.com/news/cities/Coimbatore/established-arts-and-science-colleges-make-a-case-for-policy-intervention-to-transition-into-brownfield-universities/article71787559.ece",
     "published": "2026-12-07",
@@ -97,27 +89,11 @@
    },
    {
     "kind": "city",
-    "title": "Textile industry reiterates demand for removal of customs duty on cotton",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/textile-industry-reiterates-demand-for-removal-of-customs-duty-on-cotton/article71777038.ece",
-    "published": "2026-12-05",
+    "title": "City college principal takes part in inaugural conference of India-Israel Academic Cooperation Forum",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/city-college-principal-takes-part-in-inaugural-conference-of-india-israel-academic-cooperation-forum/article71796293.ece",
+    "published": "2026-12-09",
     "source": "The Hindu",
-    "score": 2
-   },
-   {
-    "kind": "city",
-    "title": "Nature trail at Iduvai Agroforestry Farm initiates toppers in competitions into immersive learning",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/nature-trail-at-iduvai-agroforestry-farm-initiates-toppers-in-competitions-into-immersive-learning/article71781075.ece",
-    "published": "2026-12-05",
-    "source": "The Hindu",
-    "score": 2
-   },
-   {
-    "kind": "city",
-    "title": "Sri Krishna Knowledge Foundation inaugurated as deemed university",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/sri-krishna-knowledge-foundation-inaugurated-as-deemed-university/article71780611.ece",
-    "published": "2026-12-05",
-    "source": "The Hindu",
-    "score": 2
+    "score": 3
    },
    {
     "kind": "city",
@@ -145,8 +121,32 @@
    },
    {
     "kind": "city",
+    "title": "TNAU hosts international training course on farming systems analysis",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/tnau-hosts-international-training-course-on-farming-systems-analysis/articleshow/136599596.cms",
+    "published": null,
+    "source": "Times of India",
+    "score": 1
+   },
+   {
+    "kind": "city",
     "title": "Manufacturing units moving to other states does not pose any major setback to TN’s textile ecosystem: Former SIMA chairman",
     "url": "https://timesofindia.indiatimes.com/city/coimbatore/manufacturing-units-moving-to-other-states-does-not-pose-any-major-setback-to-tns-textile-ecosystem-former-sima-chairman/articleshow/136536088.cms",
+    "published": null,
+    "source": "Times of India",
+    "score": 1
+   },
+   {
+    "kind": "city",
+    "title": "Govt schoolteacher in Tirupur held for asking girl students to send intimate photographs",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/govt-schoolteacher-in-tirupur-held-for-asking-girl-students-to-send-intimate-photographs/articleshow/136534396.cms",
+    "published": null,
+    "source": "Times of India",
+    "score": 1
+   },
+   {
+    "kind": "city",
+    "title": "School students petition Coimbatore district collector seeking action to end factory noise pollution",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/school-students-petition-coimbatore-district-collector-seeking-action-to-end-factory-noise-pollution/articleshow/136533414.cms",
     "published": null,
     "source": "Times of India",
     "score": 1
@@ -154,7 +154,7 @@
   ]
  },
  "quote": {
-  "text": "Start where you are. Use what you have. Do what you can.",
-  "author": "Arthur Ashe"
+  "text": "Learn thoroughly what should be learnt, and then live by that learning.",
+  "author": "Thirukkural, Kural 391 (translation)"
  }
 }
