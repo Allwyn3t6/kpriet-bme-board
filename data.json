@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:09:41.788939+05:30",
+ "updated": "2026-12-11T09:00:16.166622+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -81,27 +81,11 @@
   "city": [
    {
     "kind": "city",
-    "title": "Established arts and science colleges make a case for policy-intervention to transition into Brownfield universities",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/established-arts-and-science-colleges-make-a-case-for-policy-intervention-to-transition-into-brownfield-universities/article71787559.ece",
-    "published": "2026-12-07",
-    "source": "The Hindu",
-    "score": 3
-   },
-   {
-    "kind": "city",
     "title": "City college principal takes part in inaugural conference of India-Israel Academic Cooperation Forum",
     "url": "https://www.thehindu.com/news/cities/Coimbatore/city-college-principal-takes-part-in-inaugural-conference-of-india-israel-academic-cooperation-forum/article71796293.ece",
     "published": "2026-12-09",
     "source": "The Hindu",
     "score": 3
-   },
-   {
-    "kind": "city",
-    "title": "Symposium on Nuclear Physics gets off to a start at Bharathiar University",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/symposium-on-nuclear-physics-gets-off-to-a-start-at-bharathiar-university/article71788018.ece",
-    "published": "2026-12-07",
-    "source": "The Hindu",
-    "score": 2
    },
    {
     "kind": "city",
@@ -121,6 +105,14 @@
    },
    {
     "kind": "city",
+    "title": "Coimbatore’s Gandhi Park swimming pool to undergo Rs 29lakh repair",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/coimbatores-gandhi-park-swimming-pool-to-undergo-rs-29lakh-repair/articleshow/136631050.cms",
+    "published": null,
+    "source": "Times of India",
+    "score": 1
+   },
+   {
+    "kind": "city",
     "title": "TNAU hosts international training course on farming systems analysis",
     "url": "https://timesofindia.indiatimes.com/city/coimbatore/tnau-hosts-international-training-course-on-farming-systems-analysis/articleshow/136599596.cms",
     "published": null,
@@ -129,32 +121,40 @@
    },
    {
     "kind": "city",
-    "title": "Manufacturing units moving to other states does not pose any major setback to TN’s textile ecosystem: Former SIMA chairman",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/manufacturing-units-moving-to-other-states-does-not-pose-any-major-setback-to-tns-textile-ecosystem-former-sima-chairman/articleshow/136536088.cms",
-    "published": null,
-    "source": "Times of India",
+    "title": "Sports store gutted in Coimbatore",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/sports-store-gutted-in-coimbatore/article71801187.ece",
+    "published": "2026-12-10",
+    "source": "The Hindu",
     "score": 1
    },
    {
     "kind": "city",
-    "title": "Govt schoolteacher in Tirupur held for asking girl students to send intimate photographs",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/govt-schoolteacher-in-tirupur-held-for-asking-girl-students-to-send-intimate-photographs/articleshow/136534396.cms",
-    "published": null,
-    "source": "Times of India",
+    "title": "Textiles Minister defends Chief Minister’s Norway visit",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/textiles-minister-defends-chief-ministers-norway-visit/article71799313.ece",
+    "published": "2026-12-10",
+    "source": "The Hindu",
     "score": 1
    },
    {
     "kind": "city",
-    "title": "School students petition Coimbatore district collector seeking action to end factory noise pollution",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/school-students-petition-coimbatore-district-collector-seeking-action-to-end-factory-noise-pollution/articleshow/136533414.cms",
-    "published": null,
-    "source": "Times of India",
+    "title": "Farmers trained in improving cassava cultivation at Kadambur Hills",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/farmers-trained-in-improving-cassava-cultivation-at-kadambur-hills/article71799357.ece",
+    "published": "2026-12-10",
+    "source": "The Hindu",
+    "score": 1
+   },
+   {
+    "kind": "city",
+    "title": "Private job fair in Coimbatore on December 19",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/private-job-fair-in-coimbatore-on-december-19/article71791075.ece",
+    "published": "2026-12-08",
+    "source": "The Hindu",
     "score": 1
    }
   ]
  },
  "quote": {
-  "text": "Learn thoroughly what should be learnt, and then live by that learning.",
-  "author": "Thirukkural, Kural 391 (translation)"
+  "text": "As deep as you dig a well in the sand, so much water springs; as much as you learn, so much wisdom flows.",
+  "author": "Thirukkural, Kural 396 (translation)"
  }
 }
