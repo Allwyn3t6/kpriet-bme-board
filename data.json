@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:00:16.166622+05:30",
+ "updated": "2026-12-12T16:38:27.568814+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -73,9 +73,9 @@
    },
    {
     "kind": "kpriet_event",
-    "title": "From Classroom to Industry: Skills for Future Chemical Engineers",
-    "url": "https://www.kpriet.ac.in/happenings/4634/from-classroom-to-industry-skills-for-future-chemical-engineers",
-    "published": "2027-02-27"
+    "title": "AI-Powered Design, Modelling and Simulation",
+    "url": "https://www.kpriet.ac.in/happenings/5374/ai-powered-design-modelling-and-simulation",
+    "published": "2026-12-18"
    }
   ],
   "city": [
@@ -89,19 +89,43 @@
    },
    {
     "kind": "city",
-    "title": "Salem Book Fair clocks ₹2.50 crore in sales as 11-day event concludes",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/salem-book-fair-clocks-250-crore-in-sales-as-11-day-event-concludes/article71790429.ece",
-    "published": "2026-12-08",
+    "title": "'Products of PSG Products Expo' in Coimbatore sets Guinness record for most exhibitors an alumni business exhibition",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/products-of-psg-products-expo-in-coimbatore-sets-guinness-record-for-most-exhibitors-an-alumni-business-exhibition/articleshow/136663867.cms",
+    "published": null,
+    "source": "Times of India",
+    "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "Managements of private self-financing colleges seek a relook at ‘Vetri Laptop’ scheme, highlighting necessity for inclusion of all eligible students",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/managements-of-private-self-financing-colleges-seek-a-relook-at-vetri-laptop-scheme-highlighting-necessity-for-inclusion-of-all-eligible-students/article71804704.ece",
+    "published": "2026-12-11",
     "source": "The Hindu",
     "score": 2
    },
    {
     "kind": "city",
-    "title": "Experiential tourism: An immersive journey into Pollachi’s culture, crafts and hospitality",
-    "url": "https://www.thehindu.com/life-and-style/experiential-tourism-an-immersive-journey-into-pollachis-culture-crafts-and-hospitality/article71776506.ece",
-    "published": "2026-12-08",
+    "title": "Rajinikanth fans celebrate his birthday with a sing-along party and Superstar-themed cycle rides",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/rajinikanth-fans-celebrate-his-birthday-with-a-sing-along-party-and-superstar-themed-cycle-rides/article71802918.ece",
+    "published": "2026-12-11",
     "source": "The Hindu",
     "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "Training programme for surveyors, draftsmen inaugurated",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/training-programme-for-surveyors-draftsmen-inaugurated/article71803457.ece",
+    "published": "2026-12-11",
+    "source": "The Hindu",
+    "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "More than 500 ex-servicemen attend job fair at Sulur Air Force Station",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/more-than-500-ex-servicemen-attend-job-fair-at-sulur-air-force-station/articleshow/136655389.cms",
+    "published": null,
+    "source": "Times of India",
+    "score": 1
    },
    {
     "kind": "city",
@@ -126,35 +150,11 @@
     "published": "2026-12-10",
     "source": "The Hindu",
     "score": 1
-   },
-   {
-    "kind": "city",
-    "title": "Textiles Minister defends Chief Minister’s Norway visit",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/textiles-minister-defends-chief-ministers-norway-visit/article71799313.ece",
-    "published": "2026-12-10",
-    "source": "The Hindu",
-    "score": 1
-   },
-   {
-    "kind": "city",
-    "title": "Farmers trained in improving cassava cultivation at Kadambur Hills",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/farmers-trained-in-improving-cassava-cultivation-at-kadambur-hills/article71799357.ece",
-    "published": "2026-12-10",
-    "source": "The Hindu",
-    "score": 1
-   },
-   {
-    "kind": "city",
-    "title": "Private job fair in Coimbatore on December 19",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/private-job-fair-in-coimbatore-on-december-19/article71791075.ece",
-    "published": "2026-12-08",
-    "source": "The Hindu",
-    "score": 1
    }
   ]
  },
  "quote": {
-  "text": "As deep as you dig a well in the sand, so much water springs; as much as you learn, so much wisdom flows.",
-  "author": "Thirukkural, Kural 396 (translation)"
+  "text": "Learning is the true wealth that never perishes; all other riches are not wealth.",
+  "author": "Thirukkural, Kural 400 (translation)"
  }
 }
