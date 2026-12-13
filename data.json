@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:38:27.568814+05:30",
+ "updated": "2026-12-13T08:26:54.267778+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -81,9 +81,9 @@
   "city": [
    {
     "kind": "city",
-    "title": "City college principal takes part in inaugural conference of India-Israel Academic Cooperation Forum",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/city-college-principal-takes-part-in-inaugural-conference-of-india-israel-academic-cooperation-forum/article71796293.ece",
-    "published": "2026-12-09",
+    "title": "Hospital launches three-year free health screening programme in Coimbatore",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/hospital-launches-three-year-free-health-screening-programme-in-coimbatore/article71807657.ece",
+    "published": "2026-12-12",
     "source": "The Hindu",
     "score": 3
    },
@@ -121,6 +121,14 @@
    },
    {
     "kind": "city",
+    "title": "Appointment-based outpatient care will be introduced in TN govt hospitals: Minister",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/appointment-based-outpatient-care-will-be-introduced-in-tn-govt-hospitals-minister/articleshow/136685239.cms",
+    "published": null,
+    "source": "Times of India",
+    "score": 1
+   },
+   {
+    "kind": "city",
     "title": "More than 500 ex-servicemen attend job fair at Sulur Air Force Station",
     "url": "https://timesofindia.indiatimes.com/city/coimbatore/more-than-500-ex-servicemen-attend-job-fair-at-sulur-air-force-station/articleshow/136655389.cms",
     "published": null,
@@ -137,14 +145,6 @@
    },
    {
     "kind": "city",
-    "title": "TNAU hosts international training course on farming systems analysis",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/tnau-hosts-international-training-course-on-farming-systems-analysis/articleshow/136599596.cms",
-    "published": null,
-    "source": "Times of India",
-    "score": 1
-   },
-   {
-    "kind": "city",
     "title": "Sports store gutted in Coimbatore",
     "url": "https://www.thehindu.com/news/cities/Coimbatore/sports-store-gutted-in-coimbatore/article71801187.ece",
     "published": "2026-12-10",
@@ -154,7 +154,7 @@
   ]
  },
  "quote": {
-  "text": "Learning is the true wealth that never perishes; all other riches are not wealth.",
-  "author": "Thirukkural, Kural 400 (translation)"
+  "text": "Whatever you hear, from whomever, wisdom is to discern the truth in it.",
+  "author": "Thirukkural, Kural 423 (translation)"
  }
 }
