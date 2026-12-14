@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:26:54.267778+05:30",
+ "updated": "2026-12-14T13:26:20.096613+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -145,16 +145,16 @@
    },
    {
     "kind": "city",
-    "title": "Sports store gutted in Coimbatore",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/sports-store-gutted-in-coimbatore/article71801187.ece",
-    "published": "2026-12-10",
+    "title": "Garment industry to implement measures to attract and retain workers",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/garment-industry-to-implement-measures-to-attract-and-retain-workers/article71805263.ece",
+    "published": "2026-12-11",
     "source": "The Hindu",
     "score": 1
    }
   ]
  },
  "quote": {
-  "text": "Whatever you hear, from whomever, wisdom is to discern the truth in it.",
-  "author": "Thirukkural, Kural 423 (translation)"
+  "text": "Those who resolve firmly will achieve what they resolve, just as they resolved it.",
+  "author": "Thirukkural, Kural 666 (translation)"
  }
 }
