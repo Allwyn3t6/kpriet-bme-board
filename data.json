@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:26:20.096613+05:30",
+ "updated": "2026-12-15T10:40:25.301366+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -61,12 +61,6 @@
   "events": [
    {
     "kind": "kpriet_event",
-    "title": "One-Week Winter Student Internship Programme",
-    "url": "https://www.kpriet.ac.in/happenings/5363/one-week-winter-student-internship-programme",
-    "published": "2026-12-14"
-   },
-   {
-    "kind": "kpriet_event",
     "title": "SMART ENERGY 360° Power Conversion and Intelligent Home Energy Management",
     "url": "https://www.kpriet.ac.in/happenings/5364/smart-energy-360-power-conversion-and-intelligent-home-energy-management",
     "published": "2026-12-18"
@@ -76,6 +70,12 @@
     "title": "AI-Powered Design, Modelling and Simulation",
     "url": "https://www.kpriet.ac.in/happenings/5374/ai-powered-design-modelling-and-simulation",
     "published": "2026-12-18"
+   },
+   {
+    "kind": "kpriet_event",
+    "title": "From Classroom to Industry: Skills for Future Chemical Engineers",
+    "url": "https://www.kpriet.ac.in/happenings/4634/from-classroom-to-industry-skills-for-future-chemical-engineers",
+    "published": "2027-02-27"
    }
   ],
   "city": [
@@ -86,6 +86,14 @@
     "published": "2026-12-12",
     "source": "The Hindu",
     "score": 3
+   },
+   {
+    "kind": "city",
+    "title": "It’s time for Tamil Nadu temple elephants to unwind",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/its-time-for-tamil-nadu-temple-elephants-to-unwind/articleshow/136732289.cms",
+    "published": null,
+    "source": "Times of India",
+    "score": 2
    },
    {
     "kind": "city",
@@ -121,40 +129,32 @@
    },
    {
     "kind": "city",
-    "title": "Appointment-based outpatient care will be introduced in TN govt hospitals: Minister",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/appointment-based-outpatient-care-will-be-introduced-in-tn-govt-hospitals-minister/articleshow/136685239.cms",
-    "published": null,
-    "source": "Times of India",
-    "score": 1
-   },
-   {
-    "kind": "city",
-    "title": "More than 500 ex-servicemen attend job fair at Sulur Air Force Station",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/more-than-500-ex-servicemen-attend-job-fair-at-sulur-air-force-station/articleshow/136655389.cms",
-    "published": null,
-    "source": "Times of India",
-    "score": 1
-   },
-   {
-    "kind": "city",
-    "title": "Coimbatore’s Gandhi Park swimming pool to undergo Rs 29lakh repair",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/coimbatores-gandhi-park-swimming-pool-to-undergo-rs-29lakh-repair/articleshow/136631050.cms",
-    "published": null,
-    "source": "Times of India",
-    "score": 1
-   },
-   {
-    "kind": "city",
-    "title": "Garment industry to implement measures to attract and retain workers",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/garment-industry-to-implement-measures-to-attract-and-retain-workers/article71805263.ece",
-    "published": "2026-12-11",
+    "title": "Indian textile exporters have more opportunities in Canada with CEPA, says SIMA",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/indian-textile-exporters-have-more-opportunities-in-canada-with-cepa-says-sima/article71815246.ece",
+    "published": "2026-12-14",
     "source": "The Hindu",
-    "score": 1
+    "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "Tamil Nadu temple elephants gather at Thekkampatti rejuvenation camp after five years",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-temple-elephants-reunite-at-thekkampatti-rejuvenation-camp-after-five-years/article71813270.ece",
+    "published": "2026-12-14",
+    "source": "The Hindu",
+    "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "48-day temple elephant rejuvenation camp to begin at Thekkampatti on December 14",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/48-day-rejuvenation-camp-for-temple-elephants-to-begin-at-thekkampatti-on-december-14-2026/article71811054.ece",
+    "published": "2026-12-14",
+    "source": "The Hindu",
+    "score": 2
    }
   ]
  },
  "quote": {
-  "text": "Those who resolve firmly will achieve what they resolve, just as they resolved it.",
-  "author": "Thirukkural, Kural 666 (translation)"
+  "text": "Dream, dream, dream. Dreams transform into thoughts and thoughts result in action.",
+  "author": "Dr. A. P. J. Abdul Kalam"
  }
 }
