@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:40:25.301366+05:30",
+ "updated": "2026-12-16T06:43:17.587283+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -41,6 +41,12 @@
   "stories": [
    {
     "kind": "kpriet_story",
+    "title": "Singapore Delegations Visit",
+    "url": "https://www.kpriet.ac.in/stories/5378/singapore-delegations-visit",
+    "published": "2026-12-09"
+   },
+   {
+    "kind": "kpriet_story",
     "title": "Inaugural Ceremony Industry sponsored Centre of Excellence for Product Development Centre: Vertex",
     "url": "https://www.kpriet.ac.in/stories/5301/inaugural-ceremony-industry-sponsored-centre-of-excellence-for-product-development-centre-vertex",
     "published": "2026-11-25"
@@ -49,12 +55,6 @@
     "kind": "kpriet_story",
     "title": "HackerRank Code Sprint: Freshers Edition- 2026",
     "url": "https://www.kpriet.ac.in/stories/5325/hackerrank-code-sprint-freshers-edition-2026",
-    "published": "2026-11-24"
-   },
-   {
-    "kind": "kpriet_story",
-    "title": "SCIENCE SPARK – SCHOOL SCIENCE ENRICHMENT PROGRAMME",
-    "url": "https://www.kpriet.ac.in/stories/5327/science-spark-school-science-enrichment-programme",
     "published": "2026-11-24"
    }
   ],
@@ -81,9 +81,25 @@
   "city": [
    {
     "kind": "city",
-    "title": "Hospital launches three-year free health screening programme in Coimbatore",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/hospital-launches-three-year-free-health-screening-programme-in-coimbatore/article71807657.ece",
-    "published": "2026-12-12",
+    "title": "12 contractual appointments to be made in Government Medical College Hospital, Tiruppur, under National Health Mission",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/12-contractual-appointments-to-be-made-in-government-medical-college-hospital-tiruppur-under-national-health-mission/article71818222.ece",
+    "published": "2026-12-15",
+    "source": "The Hindu",
+    "score": 4
+   },
+   {
+    "kind": "city",
+    "title": "Textile industry sees India-US trade pact boosting exports, sourcing opportunities",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/textile-industry-sees-india-us-trade-pact-boosting-exports-sourcing-opportunities/articleshow/136762216.cms",
+    "published": null,
+    "source": "Times of India",
+    "score": 3
+   },
+   {
+    "kind": "city",
+    "title": "Transferred regular faculty assume duty at government arts and science colleges",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/transferred-regular-faculty-assume-duty-at-government-arts-and-science-colleges/article71819011.ece",
+    "published": "2026-12-15",
     "source": "The Hindu",
     "score": 3
    },
@@ -101,30 +117,6 @@
     "url": "https://timesofindia.indiatimes.com/city/coimbatore/products-of-psg-products-expo-in-coimbatore-sets-guinness-record-for-most-exhibitors-an-alumni-business-exhibition/articleshow/136663867.cms",
     "published": null,
     "source": "Times of India",
-    "score": 2
-   },
-   {
-    "kind": "city",
-    "title": "Managements of private self-financing colleges seek a relook at ‘Vetri Laptop’ scheme, highlighting necessity for inclusion of all eligible students",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/managements-of-private-self-financing-colleges-seek-a-relook-at-vetri-laptop-scheme-highlighting-necessity-for-inclusion-of-all-eligible-students/article71804704.ece",
-    "published": "2026-12-11",
-    "source": "The Hindu",
-    "score": 2
-   },
-   {
-    "kind": "city",
-    "title": "Rajinikanth fans celebrate his birthday with a sing-along party and Superstar-themed cycle rides",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/rajinikanth-fans-celebrate-his-birthday-with-a-sing-along-party-and-superstar-themed-cycle-rides/article71802918.ece",
-    "published": "2026-12-11",
-    "source": "The Hindu",
-    "score": 2
-   },
-   {
-    "kind": "city",
-    "title": "Training programme for surveyors, draftsmen inaugurated",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/training-programme-for-surveyors-draftsmen-inaugurated/article71803457.ece",
-    "published": "2026-12-11",
-    "source": "The Hindu",
     "score": 2
    },
    {
@@ -150,11 +142,19 @@
     "published": "2026-12-14",
     "source": "The Hindu",
     "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "Textile industry optimistic of higher market presence in the U.S. with trade agreement",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/textile-industry-optimistic-of-higher-market-presence-in-the-us-with-trade-agreement/article71819353.ece",
+    "published": "2026-12-15",
+    "source": "The Hindu",
+    "score": 2
    }
   ]
  },
  "quote": {
-  "text": "Dream, dream, dream. Dreams transform into thoughts and thoughts result in action.",
+  "text": "Excellence is a continuous process and not an accident.",
   "author": "Dr. A. P. J. Abdul Kalam"
  }
 }
