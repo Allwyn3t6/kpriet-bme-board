@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:43:17.587283+05:30",
+ "updated": "2026-12-17T07:56:58.551682+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -113,14 +113,6 @@
    },
    {
     "kind": "city",
-    "title": "'Products of PSG Products Expo' in Coimbatore sets Guinness record for most exhibitors an alumni business exhibition",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/products-of-psg-products-expo-in-coimbatore-sets-guinness-record-for-most-exhibitors-an-alumni-business-exhibition/articleshow/136663867.cms",
-    "published": null,
-    "source": "Times of India",
-    "score": 2
-   },
-   {
-    "kind": "city",
     "title": "Indian textile exporters have more opportunities in Canada with CEPA, says SIMA",
     "url": "https://www.thehindu.com/news/cities/Coimbatore/indian-textile-exporters-have-more-opportunities-in-canada-with-cepa-says-sima/article71815246.ece",
     "published": "2026-12-14",
@@ -150,11 +142,19 @@
     "published": "2026-12-15",
     "source": "The Hindu",
     "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "BU to issue NOC for affiliated colleges applying for ‘Deemed to be University’ status only after prior govt. approval",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/bu-to-issue-noc-for-affiliated-colleges-applying-for-deemed-to-be-university-status-only-after-prior-govt-approval/article71818176.ece",
+    "published": "2026-12-15",
+    "source": "The Hindu",
+    "score": 2
    }
   ]
  },
  "quote": {
-  "text": "Excellence is a continuous process and not an accident.",
+  "text": "If you want to shine like a sun, first burn like a sun.",
   "author": "Dr. A. P. J. Abdul Kalam"
  }
 }
