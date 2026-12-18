@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:56:58.551682+05:30",
+ "updated": "2026-12-18T06:11:51.561186+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -121,22 +121,6 @@
    },
    {
     "kind": "city",
-    "title": "Tamil Nadu temple elephants gather at Thekkampatti rejuvenation camp after five years",
-    "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-temple-elephants-reunite-at-thekkampatti-rejuvenation-camp-after-five-years/article71813270.ece",
-    "published": "2026-12-14",
-    "source": "The Hindu",
-    "score": 2
-   },
-   {
-    "kind": "city",
-    "title": "48-day temple elephant rejuvenation camp to begin at Thekkampatti on December 14",
-    "url": "https://www.thehindu.com/news/national/tamil-nadu/48-day-rejuvenation-camp-for-temple-elephants-to-begin-at-thekkampatti-on-december-14-2026/article71811054.ece",
-    "published": "2026-12-14",
-    "source": "The Hindu",
-    "score": 2
-   },
-   {
-    "kind": "city",
     "title": "Textile industry optimistic of higher market presence in the U.S. with trade agreement",
     "url": "https://www.thehindu.com/news/cities/Coimbatore/textile-industry-optimistic-of-higher-market-presence-in-the-us-with-trade-agreement/article71819353.ece",
     "published": "2026-12-15",
@@ -150,11 +134,27 @@
     "published": "2026-12-15",
     "source": "The Hindu",
     "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "Over 28,000 participants expected for Coimbatore Marathon on December 20",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/over-28000-participants-expected-for-coimbatore-marathon-on-december-20/article71821561.ece",
+    "published": "2026-12-16",
+    "source": "The Hindu",
+    "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "Railways to run special trains between Mangaluru and Chennai via Podanur",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/railways-to-run-special-trains-between-mangaluru-and-chennai-via-podanur/articleshow/136827240.cms",
+    "published": null,
+    "source": "Times of India",
+    "score": 1
    }
   ]
  },
  "quote": {
-  "text": "If you want to shine like a sun, first burn like a sun.",
-  "author": "Dr. A. P. J. Abdul Kalam"
+  "text": "Arise, awake, and stop not till the goal is reached.",
+  "author": "Swami Vivekananda"
  }
 }
