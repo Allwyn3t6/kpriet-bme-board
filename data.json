@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:42:28.284443+05:30",
+ "updated": "2026-12-20T06:28:51.759351+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -75,54 +75,6 @@
   "city": [
    {
     "kind": "city",
-    "title": "12 contractual appointments to be made in Government Medical College Hospital, Tiruppur, under National Health Mission",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/12-contractual-appointments-to-be-made-in-government-medical-college-hospital-tiruppur-under-national-health-mission/article71818222.ece",
-    "published": "2026-12-15",
-    "source": "The Hindu",
-    "score": 4
-   },
-   {
-    "kind": "city",
-    "title": "Textile industry sees India-US trade pact boosting exports, sourcing opportunities",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/textile-industry-sees-india-us-trade-pact-boosting-exports-sourcing-opportunities/articleshow/136762216.cms",
-    "published": null,
-    "source": "Times of India",
-    "score": 3
-   },
-   {
-    "kind": "city",
-    "title": "Transferred regular faculty assume duty at government arts and science colleges",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/transferred-regular-faculty-assume-duty-at-government-arts-and-science-colleges/article71819011.ece",
-    "published": "2026-12-15",
-    "source": "The Hindu",
-    "score": 3
-   },
-   {
-    "kind": "city",
-    "title": "It’s time for Tamil Nadu temple elephants to unwind",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/its-time-for-tamil-nadu-temple-elephants-to-unwind/articleshow/136732289.cms",
-    "published": null,
-    "source": "Times of India",
-    "score": 2
-   },
-   {
-    "kind": "city",
-    "title": "Textile industry optimistic of higher market presence in the U.S. with trade agreement",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/textile-industry-optimistic-of-higher-market-presence-in-the-us-with-trade-agreement/article71819353.ece",
-    "published": "2026-12-15",
-    "source": "The Hindu",
-    "score": 2
-   },
-   {
-    "kind": "city",
-    "title": "BU to issue NOC for affiliated colleges applying for ‘Deemed to be University’ status only after prior govt. approval",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/bu-to-issue-noc-for-affiliated-colleges-applying-for-deemed-to-be-university-status-only-after-prior-govt-approval/article71818176.ece",
-    "published": "2026-12-15",
-    "source": "The Hindu",
-    "score": 2
-   },
-   {
-    "kind": "city",
     "title": "Over 28,000 participants expected for Coimbatore Marathon on December 20",
     "url": "https://www.thehindu.com/news/cities/Coimbatore/over-28000-participants-expected-for-coimbatore-marathon-on-december-20/article71821561.ece",
     "published": "2026-12-16",
@@ -139,16 +91,64 @@
    },
    {
     "kind": "city",
+    "title": "TNAU’s career event sensitises students to start-up ecosystem",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/tnaus-career-event-sensitises-students-to-start-up-ecosystem/article71835165.ece",
+    "published": "2026-12-19",
+    "source": "The Hindu",
+    "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "Coimbatore corporation planning to install automatic vertical rotary car parking systems on Raja Street, Gandhipuram Cross Cut Road",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/coimbatore-corporation-planning-to-install-automatic-vertical-rotary-car-parking-systems-on-raja-street-gandhipuram-cross-cut-road/articleshow/136881324.cms",
+    "published": null,
+    "source": "Times of India",
+    "score": 1
+   },
+   {
+    "kind": "city",
+    "title": "Dengue under control in Tamil Nadu, public must prevent water stagnation: Health minister",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/dengue-under-control-in-tamil-nadu-public-must-prevent-water-stagnation-health-minister/articleshow/136877785.cms",
+    "published": null,
+    "source": "Times of India",
+    "score": 1
+   },
+   {
+    "kind": "city",
     "title": "Railways to run special trains between Mangaluru and Chennai via Podanur",
     "url": "https://timesofindia.indiatimes.com/city/coimbatore/railways-to-run-special-trains-between-mangaluru-and-chennai-via-podanur/articleshow/136827240.cms",
     "published": null,
     "source": "Times of India",
     "score": 1
+   },
+   {
+    "kind": "city",
+    "title": "Rs 50lakh insurance coverage for visitors to Thekkampatti elephant camp",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/rs-50lakh-insurance-coverage-for-visitors-to-thekkampatti-elephant-camp/articleshow/136825352.cms",
+    "published": null,
+    "source": "Times of India",
+    "score": 1
+   },
+   {
+    "kind": "city",
+    "title": "Coimbatore underground drainage work nearing completion, but road restoration is a concern",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/coimbatore-underground-drainage-work-nearing-completion-but-road-restoration-a-concern/articleshow/136791615.cms",
+    "published": null,
+    "source": "Times of India",
+    "score": 1
+   },
+   {
+    "kind": "city",
+    "title": "Water table falls as southwest, northeast monsoons bring less rain in 2026",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/water-table-falls-as-southwest-northeast-monsoons-bring-less-rain-in-2026/article71823624.ece",
+    "published": "2026-12-16",
+    "source": "The Hindu",
+    "score": 1
    }
   ]
  },
  "quote": {
-  "text": "Take up one idea. Make that one idea your life.",
+  "text": "Education is the manifestation of the perfection already in man.",
   "author": "Swami Vivekananda"
  }
 }
