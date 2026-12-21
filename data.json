@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:28:51.759351+05:30",
+ "updated": "2026-12-21T07:36:51.685102+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -75,6 +75,22 @@
   "city": [
    {
     "kind": "city",
+    "title": "Coimbatore Marathon draws large participation, promotes cancer awareness",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/coimbatore-marathon-draws-large-participation-promotes-cancer-awareness/article71838370.ece",
+    "published": "2026-12-20",
+    "source": "The Hindu",
+    "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "Advanced Wildlife Monitoring and Elephant Protection Systems in ATR impresses Russian Forestry team",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/advanced-wildlife-monitoring-and-elephant-protection-systems-in-atr-impresses-russian-forestry-team/article71838279.ece",
+    "published": "2026-12-20",
+    "source": "The Hindu",
+    "score": 2
+   },
+   {
+    "kind": "city",
     "title": "Over 28,000 participants expected for Coimbatore Marathon on December 20",
     "url": "https://www.thehindu.com/news/cities/Coimbatore/over-28000-participants-expected-for-coimbatore-marathon-on-december-20/article71821561.ece",
     "published": "2026-12-16",
@@ -128,27 +144,11 @@
     "published": null,
     "source": "Times of India",
     "score": 1
-   },
-   {
-    "kind": "city",
-    "title": "Coimbatore underground drainage work nearing completion, but road restoration is a concern",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/coimbatore-underground-drainage-work-nearing-completion-but-road-restoration-a-concern/articleshow/136791615.cms",
-    "published": null,
-    "source": "Times of India",
-    "score": 1
-   },
-   {
-    "kind": "city",
-    "title": "Water table falls as southwest, northeast monsoons bring less rain in 2026",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/water-table-falls-as-southwest-northeast-monsoons-bring-less-rain-in-2026/article71823624.ece",
-    "published": "2026-12-16",
-    "source": "The Hindu",
-    "score": 1
    }
   ]
  },
  "quote": {
-  "text": "Education is the manifestation of the perfection already in man.",
-  "author": "Swami Vivekananda"
+  "text": "The important thing is not to stop questioning.",
+  "author": "Albert Einstein"
  }
 }
