@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:56:56.171157+05:30",
+ "updated": "2026-12-23T07:52:00.876545+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -83,6 +83,22 @@
    },
    {
     "kind": "city",
+    "title": "Ministers distribute certificates to Government Arts College students in Salem",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/ministers-distributecertificatesto-government-arts-college-students-in-salem/article71844739.ece",
+    "published": "2026-12-22",
+    "source": "The Hindu",
+    "score": 3
+   },
+   {
+    "kind": "city",
+    "title": "TN agriculture dept holds millets food festival in Coimbatore; farmer group flags lack of prior communication",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/tn-agriculture-dept-holds-millets-food-festival-coimbatore-farmer-group-flags-lack-of-prior-communication/articleshow/136953277.cms",
+    "published": null,
+    "source": "Times of India",
+    "score": 2
+   },
+   {
+    "kind": "city",
     "title": "Russian forestry officials study how AI-powered cameras help prevent elephants from being hit by trains near Coimbatore",
     "url": "https://timesofindia.indiatimes.com/city/coimbatore/russian-forestry-officials-study-how-ai-powered-cameras-help-prevent-elephants-being-hit-by-trains-near-coimbatore/articleshow/136928144.cms",
     "published": null,
@@ -115,40 +131,24 @@
    },
    {
     "kind": "city",
-    "title": "SACON in Coimbatore trains officers in modern approaches to wildlife conservation",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/sacon-in-coimbatore-trains-officers-in-modern-approaches-to-wildlife-conservation/article71831557.ece",
-    "published": "2026-12-18",
+    "title": "Agriculture students create awareness about Bharat-VISTAAR app in Erode",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/agriculture-students-create-awareness-about-bharat-vistaar-app-in-erode/article71844471.ece",
+    "published": "2026-12-22",
     "source": "The Hindu",
     "score": 2
    },
    {
     "kind": "city",
-    "title": "TNAU’s career event sensitises students to start-up ecosystem",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/tnaus-career-event-sensitises-students-to-start-up-ecosystem/article71835165.ece",
-    "published": "2026-12-19",
+    "title": "Erode startup selected for ₹15 lakh support under TANSEED scheme",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/erode-startup-selected-for-15-lakh-support-under-tanseed-scheme/article71844460.ece",
+    "published": "2026-12-22",
     "source": "The Hindu",
     "score": 2
-   },
-   {
-    "kind": "city",
-    "title": "Desilting begins in Sanganur stream in Coimbatore with public participation",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/desilting-begins-in-sanganur-stream-in-coimbatore-with-public-participation/articleshow/136927353.cms",
-    "published": null,
-    "source": "Times of India",
-    "score": 1
-   },
-   {
-    "kind": "city",
-    "title": "Coimbatore corporation planning to install automatic vertical rotary car parking systems on Raja Street, Gandhipuram Cross Cut Road",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/coimbatore-corporation-planning-to-install-automatic-vertical-rotary-car-parking-systems-on-raja-street-gandhipuram-cross-cut-road/articleshow/136881324.cms",
-    "published": null,
-    "source": "Times of India",
-    "score": 1
    }
   ]
  },
  "quote": {
-  "text": "Nothing in life is to be feared, it is only to be understood.",
-  "author": "Marie Curie"
+  "text": "The best way to predict the future is to invent it.",
+  "author": "Alan Kay"
  }
 }
