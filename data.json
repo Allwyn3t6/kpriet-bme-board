@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:46:28.062203+05:30",
+ "updated": "2026-12-25T08:38:29.761113+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -75,14 +75,6 @@
   "city": [
    {
     "kind": "city",
-    "title": "Coimbatore Medical College to celebrate diamond jubilee on December 27",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/coimbatore-medical-college-to-celebrate-diamond-jubilee-on-december-27/article71841343.ece",
-    "published": "2026-12-21",
-    "source": "The Hindu",
-    "score": 3
-   },
-   {
-    "kind": "city",
     "title": "Ministers distribute certificates to Government Arts College students in Salem",
     "url": "https://www.thehindu.com/news/cities/Coimbatore/ministers-distributecertificatesto-government-arts-college-students-in-salem/article71844739.ece",
     "published": "2026-12-22",
@@ -139,16 +131,24 @@
    },
    {
     "kind": "city",
-    "title": "Desilting begins in Sanganur stream in Coimbatore with public participation",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/desilting-begins-in-sanganur-stream-in-coimbatore-with-public-participation/articleshow/136927353.cms",
-    "published": null,
-    "source": "Times of India",
-    "score": 1
+    "title": "Double decker bus service launched as part of Coimbatore Vizha",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/double-decker-bus-service-launched-as-part-of-coimbatore-vizha/article71853849.ece",
+    "published": "2026-12-25",
+    "source": "The Hindu",
+    "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "Make science learning broad to foster path-breaking research: Nobel Laureate Venkatraman Ramakrishan",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/make-science-learning-broad-to-foster-path-breaking-researches-nobel-laureate-venkatraman-ramakrishan/article71854063.ece",
+    "published": "2026-12-25",
+    "source": "The Hindu",
+    "score": 2
    }
   ]
  },
  "quote": {
-  "text": "Wherever the art of medicine is loved, there is also a love of humanity.",
-  "author": "Attributed to Hippocrates"
+  "text": "Quality is never an accident; it is always the result of intelligent effort.",
+  "author": "John Ruskin"
  }
 }
