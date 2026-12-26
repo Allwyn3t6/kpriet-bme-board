@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:38:29.761113+05:30",
+ "updated": "2026-12-26T08:31:57.649176+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -91,30 +91,6 @@
    },
    {
     "kind": "city",
-    "title": "Russian forestry officials study how AI-powered cameras help prevent elephants from being hit by trains near Coimbatore",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/russian-forestry-officials-study-how-ai-powered-cameras-help-prevent-elephants-being-hit-by-trains-near-coimbatore/articleshow/136928144.cms",
-    "published": null,
-    "source": "Times of India",
-    "score": 2
-   },
-   {
-    "kind": "city",
-    "title": "Agriculture students create awareness about Bharat-VISTAAR app in Erode",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/agriculture-students-create-awareness-about-bharat-vistaar-app-in-erode/article71844471.ece",
-    "published": "2026-12-22",
-    "source": "The Hindu",
-    "score": 2
-   },
-   {
-    "kind": "city",
-    "title": "Erode startup selected for ₹15 lakh support under TANSEED scheme",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/erode-startup-selected-for-15-lakh-support-under-tanseed-scheme/article71844460.ece",
-    "published": "2026-12-22",
-    "source": "The Hindu",
-    "score": 2
-   },
-   {
-    "kind": "city",
     "title": "Coimbatore airport to have new automated parking system from Dec. 24",
     "url": "https://www.thehindu.com/news/cities/Coimbatore/coimbatore-airport-to-have-new-automated-parking-system-from-dec-24/article71848685.ece",
     "published": "2026-12-23",
@@ -131,6 +107,14 @@
    },
    {
     "kind": "city",
+    "title": "Make science learning broad to foster path-breaking research: Nobel Laureate Venkatraman Ramakrishan",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/make-science-learning-broad-to-foster-path-breaking-researches-nobel-laureate-venkatraman-ramakrishan/article71854063.ece",
+    "published": "2026-12-25",
+    "source": "The Hindu",
+    "score": 2
+   },
+   {
+    "kind": "city",
     "title": "Double decker bus service launched as part of Coimbatore Vizha",
     "url": "https://www.thehindu.com/news/cities/Coimbatore/double-decker-bus-service-launched-as-part-of-coimbatore-vizha/article71853849.ece",
     "published": "2026-12-25",
@@ -139,16 +123,32 @@
    },
    {
     "kind": "city",
-    "title": "Make science learning broad to foster path-breaking research: Nobel Laureate Venkatraman Ramakrishan",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/make-science-learning-broad-to-foster-path-breaking-researches-nobel-laureate-venkatraman-ramakrishan/article71854063.ece",
-    "published": "2026-12-25",
+    "title": "Anna University Coimbatore temporary staffers seek equal pay, job security",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/anna-university-coimbatore-temporary-staffers-seek-equal-pay-job-security/articleshow/137045415.cms",
+    "published": null,
+    "source": "Times of India",
+    "score": 1
+   },
+   {
+    "kind": "city",
+    "title": "480 non-teaching employees of Bharathiar University on consolidated pay await assurance on job certainty",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/480-non-teaching-employees-of-bharathiar-university-on-consolidated-pay-await-assurance-on-job-certainty/article71845522.ece",
+    "published": "2026-12-22",
     "source": "The Hindu",
-    "score": 2
+    "score": 1
+   },
+   {
+    "kind": "city",
+    "title": "Training programme on striped hyena conservation held in Sathyamangalam",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/training-programme-on-striped-hyena-conservation-held-in-sathyamangalam/article71844831.ece",
+    "published": "2026-12-22",
+    "source": "The Hindu",
+    "score": 1
    }
   ]
  },
  "quote": {
-  "text": "Quality is never an accident; it is always the result of intelligent effort.",
-  "author": "John Ruskin"
+  "text": "Research is to see what everybody else has seen, and to think what nobody else has thought.",
+  "author": "Albert Szent-Györgyi"
  }
 }
