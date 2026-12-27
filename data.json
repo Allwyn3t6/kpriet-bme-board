@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:31:57.649176+05:30",
+ "updated": "2026-12-27T06:20:31.251044+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -75,22 +75,6 @@
   "city": [
    {
     "kind": "city",
-    "title": "Ministers distribute certificates to Government Arts College students in Salem",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/ministers-distributecertificatesto-government-arts-college-students-in-salem/article71844739.ece",
-    "published": "2026-12-22",
-    "source": "The Hindu",
-    "score": 3
-   },
-   {
-    "kind": "city",
-    "title": "TN agriculture dept holds millets food festival in Coimbatore; farmer group flags lack of prior communication",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/tn-agriculture-dept-holds-millets-food-festival-coimbatore-farmer-group-flags-lack-of-prior-communication/articleshow/136953277.cms",
-    "published": null,
-    "source": "Times of India",
-    "score": 2
-   },
-   {
-    "kind": "city",
     "title": "Coimbatore airport to have new automated parking system from Dec. 24",
     "url": "https://www.thehindu.com/news/cities/Coimbatore/coimbatore-airport-to-have-new-automated-parking-system-from-dec-24/article71848685.ece",
     "published": "2026-12-23",
@@ -123,6 +107,14 @@
    },
    {
     "kind": "city",
+    "title": "Proposal seeks integrated medical sciences institute on defunct NTC mill campuses in Coimbatore",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/proposal-seeks-integrated-medical-sciences-institute-on-defunct-ntc-mill-campuses-in-coimbatore/article71859031.ece",
+    "published": "2026-12-26",
+    "source": "The Hindu",
+    "score": 2
+   },
+   {
+    "kind": "city",
     "title": "Anna University Coimbatore temporary staffers seek equal pay, job security",
     "url": "https://timesofindia.indiatimes.com/city/coimbatore/anna-university-coimbatore-temporary-staffers-seek-equal-pay-job-security/articleshow/137045415.cms",
     "published": null,
@@ -131,24 +123,32 @@
    },
    {
     "kind": "city",
-    "title": "480 non-teaching employees of Bharathiar University on consolidated pay await assurance on job certainty",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/480-non-teaching-employees-of-bharathiar-university-on-consolidated-pay-await-assurance-on-job-certainty/article71845522.ece",
-    "published": "2026-12-22",
+    "title": "Leopard enters factory in Hosur, walks into cage set by Forest Department after 18 hours",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/leopard-enters-hosur-factory-forest-dept-begins-operation-to-capture-it/article71848349.ece",
+    "published": "2026-12-23",
     "source": "The Hindu",
     "score": 1
    },
    {
     "kind": "city",
-    "title": "Training programme on striped hyena conservation held in Sathyamangalam",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/training-programme-on-striped-hyena-conservation-held-in-sathyamangalam/article71844831.ece",
-    "published": "2026-12-22",
+    "title": "Fresh spell of rain likely as Northeast monsoon enters final phase",
+    "url": "https://www.thehindu.com/news/cities/chennai/fresh-spell-of-rain-likely-as-northeast-monsoon-enters-final-phase/article71848595.ece",
+    "published": "2026-12-23",
+    "source": "The Hindu",
+    "score": 1
+   },
+   {
+    "kind": "city",
+    "title": "Memorial for freedom fighter Tiruppur Kumaran inaugurated in Erode",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/memorial-for-freedom-fighter-tiruppur-kumaran-inaugurated-in-erode/article71848700.ece",
+    "published": "2026-12-23",
     "source": "The Hindu",
     "score": 1
    }
   ]
  },
  "quote": {
-  "text": "Research is to see what everybody else has seen, and to think what nobody else has thought.",
-  "author": "Albert Szent-Györgyi"
+  "text": "Alone we can do so little; together we can do so much.",
+  "author": "Helen Keller"
  }
 }
