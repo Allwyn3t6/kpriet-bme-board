@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:20:31.251044+05:30",
+ "updated": "2026-12-28T12:07:06.064071+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -75,22 +75,6 @@
   "city": [
    {
     "kind": "city",
-    "title": "Coimbatore airport to have new automated parking system from Dec. 24",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/coimbatore-airport-to-have-new-automated-parking-system-from-dec-24/article71848685.ece",
-    "published": "2026-12-23",
-    "source": "The Hindu",
-    "score": 2
-   },
-   {
-    "kind": "city",
-    "title": "Applications invited for starting new industrial training institutes",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/applications-invited-for-starting-new-industrial-training-institutes/article71848592.ece",
-    "published": "2026-12-23",
-    "source": "The Hindu",
-    "score": 2
-   },
-   {
-    "kind": "city",
     "title": "Make science learning broad to foster path-breaking research: Nobel Laureate Venkatraman Ramakrishan",
     "url": "https://www.thehindu.com/news/cities/Coimbatore/make-science-learning-broad-to-foster-path-breaking-researches-nobel-laureate-venkatraman-ramakrishan/article71854063.ece",
     "published": "2026-12-25",
@@ -110,6 +94,22 @@
     "title": "Proposal seeks integrated medical sciences institute on defunct NTC mill campuses in Coimbatore",
     "url": "https://www.thehindu.com/news/cities/Coimbatore/proposal-seeks-integrated-medical-sciences-institute-on-defunct-ntc-mill-campuses-in-coimbatore/article71859031.ece",
     "published": "2026-12-26",
+    "source": "The Hindu",
+    "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "Karur exports ₹6,000 crore worth home textile products annually: report",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/karur-exports-6000-crore-worth-home-textile-products-annually-report/article71862750.ece",
+    "published": "2026-12-27",
+    "source": "The Hindu",
+    "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "168 Class 12 students in Salem district attend residential training for exams",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/168-class-12-students-in-salem-district-attend-residentialtraining-for-exams/article71861996.ece",
+    "published": "2026-12-27",
     "source": "The Hindu",
     "score": 2
    },
@@ -139,16 +139,16 @@
    },
    {
     "kind": "city",
-    "title": "Memorial for freedom fighter Tiruppur Kumaran inaugurated in Erode",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/memorial-for-freedom-fighter-tiruppur-kumaran-inaugurated-in-erode/article71848700.ece",
-    "published": "2026-12-23",
+    "title": "51 students receive education loans of ₹2.91 crore in Erode",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/51-students-receive-education-loans-of-291-crore-in-erode/article71852164.ece",
+    "published": "2026-12-24",
     "source": "The Hindu",
     "score": 1
    }
   ]
  },
  "quote": {
-  "text": "Alone we can do so little; together we can do so much.",
-  "author": "Helen Keller"
+  "text": "Science is a way of thinking much more than it is a body of knowledge.",
+  "author": "Carl Sagan"
  }
 }
