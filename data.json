@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:07:06.064071+05:30",
+ "updated": "2026-12-29T07:25:26.199721+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -75,22 +75,6 @@
   "city": [
    {
     "kind": "city",
-    "title": "Make science learning broad to foster path-breaking research: Nobel Laureate Venkatraman Ramakrishan",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/make-science-learning-broad-to-foster-path-breaking-researches-nobel-laureate-venkatraman-ramakrishan/article71854063.ece",
-    "published": "2026-12-25",
-    "source": "The Hindu",
-    "score": 2
-   },
-   {
-    "kind": "city",
-    "title": "Double decker bus service launched as part of Coimbatore Vizha",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/double-decker-bus-service-launched-as-part-of-coimbatore-vizha/article71853849.ece",
-    "published": "2026-12-25",
-    "source": "The Hindu",
-    "score": 2
-   },
-   {
-    "kind": "city",
     "title": "Proposal seeks integrated medical sciences institute on defunct NTC mill campuses in Coimbatore",
     "url": "https://www.thehindu.com/news/cities/Coimbatore/proposal-seeks-integrated-medical-sciences-institute-on-defunct-ntc-mill-campuses-in-coimbatore/article71859031.ece",
     "published": "2026-12-26",
@@ -115,40 +99,56 @@
    },
    {
     "kind": "city",
-    "title": "Anna University Coimbatore temporary staffers seek equal pay, job security",
-    "url": "https://timesofindia.indiatimes.com/city/coimbatore/anna-university-coimbatore-temporary-staffers-seek-equal-pay-job-security/articleshow/137045415.cms",
+    "title": "Looking back at the Coimbatore Book Festival",
+    "url": "https://www.thehindu.com/life-and-style/looking-back-at-the-coimbatore-book-festival/article69826618.ece",
+    "published": "2026-12-28",
+    "source": "The Hindu",
+    "score": 2
+   },
+   {
+    "kind": "city",
+    "title": "Annur’s Kovan Kulam saved from parking lot encroachment; WRD fences vulnerable stretch",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/annurs-kovan-kulam-saved-from-parking-lot-encroachment-wrd-fences-vulnerable-stretch/articleshow/137116324.cms",
     "published": null,
     "source": "Times of India",
     "score": 1
    },
    {
     "kind": "city",
-    "title": "Leopard enters factory in Hosur, walks into cage set by Forest Department after 18 hours",
-    "url": "https://www.thehindu.com/news/national/tamil-nadu/leopard-enters-hosur-factory-forest-dept-begins-operation-to-capture-it/article71848349.ece",
-    "published": "2026-12-23",
+    "title": "New Year special trains to link Chennai with Coimbatore, Podanur and Tirunelveli",
+    "url": "https://timesofindia.indiatimes.com/city/coimbatore/new-year-special-trains-to-link-chennai-with-coimbatore-podanur-and-tirunelveli/articleshow/137114800.cms",
+    "published": null,
+    "source": "Times of India",
+    "score": 1
+   },
+   {
+    "kind": "city",
+    "title": "Garbage dumping and burning along Pudur Road pose health risk",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/garbage-dumping-and-burning-along-pudur-road-pose-health-risk/article71858817.ece",
+    "published": "2026-12-26",
     "source": "The Hindu",
     "score": 1
    },
    {
     "kind": "city",
-    "title": "Fresh spell of rain likely as Northeast monsoon enters final phase",
-    "url": "https://www.thehindu.com/news/cities/chennai/fresh-spell-of-rain-likely-as-northeast-monsoon-enters-final-phase/article71848595.ece",
-    "published": "2026-12-23",
+    "title": "Increase public investment in education to 6% of GDP: former Anna University Vice-Chancellor",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/increase-public-investment-in-education-to-6-of-gdp-former-anna-university-vice-chancellor/article71859593.ece",
+    "published": "2026-12-26",
     "source": "The Hindu",
     "score": 1
    },
    {
     "kind": "city",
-    "title": "51 students receive education loans of ₹2.91 crore in Erode",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/51-students-receive-education-loans-of-291-crore-in-erode/article71852164.ece",
-    "published": "2026-12-24",
+    "title": "Delimitation exercise is against the Constitution, will phase out regional parties: VCK president",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/delimitation-exercise-is-against-the-constitution-will-phase-out-regional-parties-vck-president/article71861879.ece",
+    "published": "2026-12-27",
     "source": "The Hindu",
     "score": 1
    }
   ]
  },
  "quote": {
-  "text": "Science is a way of thinking much more than it is a body of knowledge.",
-  "author": "Carl Sagan"
+  "text": "Start where you are. Use what you have. Do what you can.",
+  "author": "Arthur Ashe"
  }
 }
