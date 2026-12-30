@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:25:26.199721+05:30",
+ "updated": "2026-12-30T12:00:34.753158+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -75,30 +75,6 @@
   "city": [
    {
     "kind": "city",
-    "title": "Proposal seeks integrated medical sciences institute on defunct NTC mill campuses in Coimbatore",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/proposal-seeks-integrated-medical-sciences-institute-on-defunct-ntc-mill-campuses-in-coimbatore/article71859031.ece",
-    "published": "2026-12-26",
-    "source": "The Hindu",
-    "score": 2
-   },
-   {
-    "kind": "city",
-    "title": "Karur exports ₹6,000 crore worth home textile products annually: report",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/karur-exports-6000-crore-worth-home-textile-products-annually-report/article71862750.ece",
-    "published": "2026-12-27",
-    "source": "The Hindu",
-    "score": 2
-   },
-   {
-    "kind": "city",
-    "title": "168 Class 12 students in Salem district attend residential training for exams",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/168-class-12-students-in-salem-district-attend-residentialtraining-for-exams/article71861996.ece",
-    "published": "2026-12-27",
-    "source": "The Hindu",
-    "score": 2
-   },
-   {
-    "kind": "city",
     "title": "Looking back at the Coimbatore Book Festival",
     "url": "https://www.thehindu.com/life-and-style/looking-back-at-the-coimbatore-book-festival/article69826618.ece",
     "published": "2026-12-28",
@@ -123,32 +99,56 @@
    },
    {
     "kind": "city",
-    "title": "Garbage dumping and burning along Pudur Road pose health risk",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/garbage-dumping-and-burning-along-pudur-road-pose-health-risk/article71858817.ece",
-    "published": "2026-12-26",
+    "title": "Salem district administration invites application for Vetri Pengal Award",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/salem-district-administration-invites-application-for-vetri-pengal-award/article71864934.ece",
+    "published": "2026-12-28",
     "source": "The Hindu",
     "score": 1
    },
    {
     "kind": "city",
-    "title": "Increase public investment in education to 6% of GDP: former Anna University Vice-Chancellor",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/increase-public-investment-in-education-to-6-of-gdp-former-anna-university-vice-chancellor/article71859593.ece",
-    "published": "2026-12-26",
+    "title": "Isha Gramotsavam draws over 80,000 participants",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/isha-gramotsavam-draws-over-80000-participants/article71865120.ece",
+    "published": "2026-12-28",
     "source": "The Hindu",
     "score": 1
    },
    {
     "kind": "city",
-    "title": "Delimitation exercise is against the Constitution, will phase out regional parties: VCK president",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/delimitation-exercise-is-against-the-constitution-will-phase-out-regional-parties-vck-president/article71861879.ece",
-    "published": "2026-12-27",
+    "title": "A learning workshop that explores models of learning and collaboration",
+    "url": "https://www.thehindu.com/society/a-learning-workshop-that-explores-modelsoflearningandcollaboration/article69712911.ece",
+    "published": "2026-12-28",
+    "source": "The Hindu",
+    "score": 1
+   },
+   {
+    "kind": "city",
+    "title": "RPSF constable saves passenger who falls while boarding moving train at Erode",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/rpsf-constable-saves-passenger-who-falls-while-boarding-moving-train-at-erode/article71864370.ece",
+    "published": "2026-12-28",
+    "source": "The Hindu",
+    "score": 1
+   },
+   {
+    "kind": "city",
+    "title": "Festive celebrations with bento cakes, chocolates, and more",
+    "url": "https://www.thehindu.com/food/festive-celebrations-with-bento-cakes-chocolates-and-more/article70627663.ece",
+    "published": "2026-12-28",
+    "source": "The Hindu",
+    "score": 1
+   },
+   {
+    "kind": "city",
+    "title": "Farmers’ association slams State Government’s move to install meters for agricultural power lines",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/farmers-association-slams-state-governments-move-to-install-meters-for-agricultural-power-lines/article71869393.ece",
+    "published": "2026-12-29",
     "source": "The Hindu",
     "score": 1
    }
   ]
  },
  "quote": {
-  "text": "Start where you are. Use what you have. Do what you can.",
-  "author": "Arthur Ashe"
+  "text": "Learn thoroughly what should be learnt, and then live by that learning.",
+  "author": "Thirukkural, Kural 391 (translation)"
  }
 }
