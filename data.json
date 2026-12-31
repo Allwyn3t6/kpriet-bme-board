@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:00:34.753158+05:30",
+ "updated": "2026-12-31T08:13:31.486199+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -41,6 +41,12 @@
   "stories": [
    {
     "kind": "kpriet_story",
+    "title": "skill development programme on Robotic Welding and NDT",
+    "url": "https://www.kpriet.ac.in/stories/5376/skill-development-programme-on-robotic-welding-and-ndt",
+    "published": null
+   },
+   {
+    "kind": "kpriet_story",
     "title": "Mandatory NSS Orientation Training Programme for NSS Programe Officers",
     "url": "https://www.kpriet.ac.in/stories/5387/mandatory-nss-orientation-training-programme-for-nss-programe-officers",
     "published": null
@@ -50,34 +56,34 @@
     "title": "Singapore Delegations Visit",
     "url": "https://www.kpriet.ac.in/stories/5378/singapore-delegations-visit",
     "published": "2026-12-09"
-   },
-   {
-    "kind": "kpriet_story",
-    "title": "Inaugural Ceremony Industry sponsored Centre of Excellence for Product Development Centre: Vertex",
-    "url": "https://www.kpriet.ac.in/stories/5301/inaugural-ceremony-industry-sponsored-centre-of-excellence-for-product-development-centre-vertex",
-    "published": "2026-11-25"
    }
   ],
   "events": [
    {
     "kind": "kpriet_event",
-    "title": "From Classroom to Industry: Skills for Future Chemical Engineers",
-    "url": "https://www.kpriet.ac.in/happenings/4634/from-classroom-to-industry-skills-for-future-chemical-engineers",
-    "published": "2027-02-27"
+    "title": "Mission Pinnacle: Unlocking India’s Premier Engineering Opportunities",
+    "url": "https://www.kpriet.ac.in/happenings/5406/mission-pinnacle-unlocking-indias-premier-engineering-opportunities",
+    "published": "2026-12-31"
    },
    {
     "kind": "kpriet_event",
-    "title": "Green Hydrogen Technologies for a Carbon-Neutral Future",
-    "url": "https://www.kpriet.ac.in/happenings/4635/green-hydrogen-technologies-for-a-carbon-neutral-future",
-    "published": "2027-03-27"
+    "title": "IoT Application Design Using Raspberry Pi",
+    "url": "https://www.kpriet.ac.in/happenings/5404/iot-application-design-using-raspberry-pi",
+    "published": "2027-01-04"
+   },
+   {
+    "kind": "kpriet_event",
+    "title": "From Classroom to Industry: Skills for Future Chemical Engineers",
+    "url": "https://www.kpriet.ac.in/happenings/4634/from-classroom-to-industry-skills-for-future-chemical-engineers",
+    "published": "2027-02-27"
    }
   ],
   "city": [
    {
     "kind": "city",
-    "title": "Looking back at the Coimbatore Book Festival",
-    "url": "https://www.thehindu.com/life-and-style/looking-back-at-the-coimbatore-book-festival/article69826618.ece",
-    "published": "2026-12-28",
+    "title": "Villagers stubborn against proposed textile park in Salem; rejects offers and explanations of SITPL",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/villagers-stubbornagainstproposed-textile-park-in-salem-rejects-offers-and-explanations-of-sitpl/article71872640.ece",
+    "published": "2026-12-30",
     "source": "The Hindu",
     "score": 2
    },
@@ -99,56 +105,56 @@
    },
    {
     "kind": "city",
-    "title": "Salem district administration invites application for Vetri Pengal Award",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/salem-district-administration-invites-application-for-vetri-pengal-award/article71864934.ece",
-    "published": "2026-12-28",
+    "title": "Sambar deer found feeding on ‘biomedical waste’ in the Nilgiris",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/sambar-deer-found-feeding-on-biomedical-waste-in-the-nilgiris/article71873145.ece",
+    "published": "2026-12-30",
     "source": "The Hindu",
     "score": 1
    },
    {
     "kind": "city",
-    "title": "Isha Gramotsavam draws over 80,000 participants",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/isha-gramotsavam-draws-over-80000-participants/article71865120.ece",
-    "published": "2026-12-28",
+    "title": "Women’s self-help groups showcase products, traditional food at VOC Park in Coimbatore",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/womens-self-help-groups-showcase-products-traditional-food-at-voc-park-in-coimbatore/article71872533.ece",
+    "published": "2026-12-30",
     "source": "The Hindu",
     "score": 1
    },
    {
     "kind": "city",
-    "title": "A learning workshop that explores models of learning and collaboration",
-    "url": "https://www.thehindu.com/society/a-learning-workshop-that-explores-modelsoflearningandcollaboration/article69712911.ece",
-    "published": "2026-12-28",
+    "title": "T.N. govt. urged to replace palm oil at fair-price shops with coconut oil, ground nut oil procured from farmers",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/tn-govt-urged-to-replace-palm-oil-at-fair-price-shops-with-coconut-oil-ground-nut-oil-procured-from-farmers/article71873128.ece",
+    "published": "2026-12-30",
     "source": "The Hindu",
     "score": 1
    },
    {
     "kind": "city",
-    "title": "RPSF constable saves passenger who falls while boarding moving train at Erode",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/rpsf-constable-saves-passenger-who-falls-while-boarding-moving-train-at-erode/article71864370.ece",
-    "published": "2026-12-28",
+    "title": "Farmer gets 3.5 years imprisonment for electrocuting wild elephant near Coimbatore",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/farmer-gets-35-years-imprisonment-for-electrocuting-wild-elephant-near-coimbatore/article71872460.ece",
+    "published": "2026-12-30",
     "source": "The Hindu",
     "score": 1
    },
    {
     "kind": "city",
-    "title": "Festive celebrations with bento cakes, chocolates, and more",
-    "url": "https://www.thehindu.com/food/festive-celebrations-with-bento-cakes-chocolates-and-more/article70627663.ece",
-    "published": "2026-12-28",
+    "title": "427 headmasters and students in Coimbatore honoured for school enrolment and academic achievements",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/427-headmasters-and-students-in-coimbatore-honoured-for-school-enrolment-and-academic-achievements/article71868759.ece",
+    "published": "2026-12-30",
     "source": "The Hindu",
     "score": 1
    },
    {
     "kind": "city",
-    "title": "Farmers’ association slams State Government’s move to install meters for agricultural power lines",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/farmers-association-slams-state-governments-move-to-install-meters-for-agricultural-power-lines/article71869393.ece",
-    "published": "2026-12-29",
+    "title": "Ellapalayam lake and park remains inaccessible to public in Erode",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/ellapalayam-lake-and-park-remains-inaccessible-to-public-in-erode/article71872019.ece",
+    "published": "2026-12-30",
     "source": "The Hindu",
     "score": 1
    }
   ]
  },
  "quote": {
-  "text": "Learn thoroughly what should be learnt, and then live by that learning.",
-  "author": "Thirukkural, Kural 391 (translation)"
+  "text": "As deep as you dig a well in the sand, so much water springs; as much as you learn, so much wisdom flows.",
+  "author": "Thirukkural, Kural 396 (translation)"
  }
 }
