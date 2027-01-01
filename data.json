@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:13:31.486199+05:30",
+ "updated": "2027-01-01T06:07:38.166912+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -41,6 +41,12 @@
   "stories": [
    {
     "kind": "kpriet_story",
+    "title": "KPRIET NSS CELL ORGANISES MEDICAL CAMP FOR PUBLIC AT KANIYURAGE",
+    "url": "https://www.kpriet.ac.in/stories/5410/kpriet-nss-cell-organises-medical-camp-for-public-at-kaniyurage",
+    "published": "2026-12-30"
+   },
+   {
+    "kind": "kpriet_story",
     "title": "skill development programme on Robotic Welding and NDT",
     "url": "https://www.kpriet.ac.in/stories/5376/skill-development-programme-on-robotic-welding-and-ndt",
     "published": null
@@ -50,21 +56,9 @@
     "title": "Mandatory NSS Orientation Training Programme for NSS Programe Officers",
     "url": "https://www.kpriet.ac.in/stories/5387/mandatory-nss-orientation-training-programme-for-nss-programe-officers",
     "published": null
-   },
-   {
-    "kind": "kpriet_story",
-    "title": "Singapore Delegations Visit",
-    "url": "https://www.kpriet.ac.in/stories/5378/singapore-delegations-visit",
-    "published": "2026-12-09"
    }
   ],
   "events": [
-   {
-    "kind": "kpriet_event",
-    "title": "Mission Pinnacle: Unlocking India’s Premier Engineering Opportunities",
-    "url": "https://www.kpriet.ac.in/happenings/5406/mission-pinnacle-unlocking-indias-premier-engineering-opportunities",
-    "published": "2026-12-31"
-   },
    {
     "kind": "kpriet_event",
     "title": "IoT Application Design Using Raspberry Pi",
@@ -76,6 +70,12 @@
     "title": "From Classroom to Industry: Skills for Future Chemical Engineers",
     "url": "https://www.kpriet.ac.in/happenings/4634/from-classroom-to-industry-skills-for-future-chemical-engineers",
     "published": "2027-02-27"
+   },
+   {
+    "kind": "kpriet_event",
+    "title": "Green Hydrogen Technologies for a Carbon-Neutral Future",
+    "url": "https://www.kpriet.ac.in/happenings/4635/green-hydrogen-technologies-for-a-carbon-neutral-future",
+    "published": "2027-03-27"
    }
   ],
   "city": [
@@ -154,7 +154,7 @@
   ]
  },
  "quote": {
-  "text": "As deep as you dig a well in the sand, so much water springs; as much as you learn, so much wisdom flows.",
-  "author": "Thirukkural, Kural 396 (translation)"
+  "text": "Learning is the true wealth that never perishes; all other riches are not wealth.",
+  "author": "Thirukkural, Kural 400 (translation)"
  }
 }
