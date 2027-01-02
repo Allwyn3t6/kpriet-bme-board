@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:07:38.166912+05:30",
+ "updated": "2027-01-02T11:48:52.161563+05:30",
  "status": {
   "KPRIET": "ok",
   "The Hindu": "ok",
@@ -89,6 +89,14 @@
    },
    {
     "kind": "city",
+    "title": "Textile industry gets relief with extension of Customs Duty exemption for cotton",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/textile-industry-gets-relief-with-extension-of-customs-duty-exemption-for-cotton/article71880515.ece",
+    "published": "2027-01-01",
+    "source": "The Hindu",
+    "score": 2
+   },
+   {
+    "kind": "city",
     "title": "Annur’s Kovan Kulam saved from parking lot encroachment; WRD fences vulnerable stretch",
     "url": "https://timesofindia.indiatimes.com/city/coimbatore/annurs-kovan-kulam-saved-from-parking-lot-encroachment-wrd-fences-vulnerable-stretch/articleshow/137116324.cms",
     "published": null,
@@ -142,19 +150,11 @@
     "published": "2026-12-30",
     "source": "The Hindu",
     "score": 1
-   },
-   {
-    "kind": "city",
-    "title": "Ellapalayam lake and park remains inaccessible to public in Erode",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/ellapalayam-lake-and-park-remains-inaccessible-to-public-in-erode/article71872019.ece",
-    "published": "2026-12-30",
-    "source": "The Hindu",
-    "score": 1
    }
   ]
  },
  "quote": {
-  "text": "Learning is the true wealth that never perishes; all other riches are not wealth.",
-  "author": "Thirukkural, Kural 400 (translation)"
+  "text": "Whatever you hear, from whomever, wisdom is to discern the truth in it.",
+  "author": "Thirukkural, Kural 423 (translation)"
  }
 }
